@@ -72,6 +72,7 @@ export default function MediaGallery({ media, onDelete }: MediaGalleryProps) {
                             </div>
                             {onDelete && (
                                 <button
+                                    type="button"
                                     onClick={(e) => {
                                         e.stopPropagation();
                                         onDelete(item.id, item.image_url);
@@ -116,6 +117,7 @@ export default function MediaGallery({ media, onDelete }: MediaGalleryProps) {
                             onClick={(e) => e.stopPropagation()}
                         >
                             <button
+                                type="button"
                                 onClick={() => setSelectedImage(null)}
                                 className="absolute -top-12 right-0 text-white hover:text-slate-300 transition-colors"
                             >
