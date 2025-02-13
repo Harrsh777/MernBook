@@ -91,6 +91,7 @@ const XpLoginScreen: React.FC<XpLoginScreenProps> = ({
 
           {/* ------------ RIGHT SIDE (Profile Box) ------------ */}
           <button
+              type="button"
             onClick={onLogin}
             className="group flex items-center gap-5 px-7 py-5 rounded-lg 
             bg-[rgba(0,0,0,0.32)] border border-white/40
@@ -122,6 +123,7 @@ const XpLoginScreen: React.FC<XpLoginScreenProps> = ({
 
           {/* Restart Button */}
           <button
+              type="button"
             onClick={() => {
               setShowOverlay(true);
               setTimeout(() => setShowModal(true), 160);
@@ -186,6 +188,7 @@ const XpLoginScreen: React.FC<XpLoginScreenProps> = ({
                   {/* Cancel button */}
                   <div className="flex justify-end mt-1">
                     <button
+                        type="button"
                       onClick={() => {
                         setShowModal(false);
                         setShowOverlay(false);
