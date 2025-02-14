@@ -166,6 +166,7 @@ export default function NotificationCenter({
         {/* Bottom CTA Buttons */}
         <div className="grid grid-cols-2 gap-2 pt-1">
           <button
+              type="button"
             onClick={() => {
               onOpenWindow("resume");
               onClose();
@@ -177,6 +178,7 @@ export default function NotificationCenter({
           </button>
 
           <button
+              type="button"
             onClick={() => {
               onOpenWindow("projects");
               onClose();
