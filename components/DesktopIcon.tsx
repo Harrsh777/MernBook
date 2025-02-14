@@ -120,6 +120,7 @@ export default function DesktopIcon({
             className="fixed z-50 w-44 bg-[#28282a]/95 backdrop-blur-xl border border-white/15 rounded-lg p-1.5 shadow-2xl text-xs text-white"
           >
             <button
+                type="button"
               onClick={(e) => {
                 e.stopPropagation();
                 setShowContextMenu(false);
@@ -131,6 +132,7 @@ export default function DesktopIcon({
             </button>
             <div className="h-px bg-white/10 my-1" />
             <button
+                type="button"
               onClick={(e) => {
                 e.stopPropagation();
                 setShowContextMenu(false);
