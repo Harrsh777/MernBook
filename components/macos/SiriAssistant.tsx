@@ -144,6 +144,7 @@ export default function SiriAssistant({ isOpen, onClose }: SiriAssistantProps) {
           </div>
 
           <button
+              type="button"
             onClick={onClose}
             className="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white/70 hover:text-white transition-colors"
           >
@@ -208,6 +209,7 @@ export default function SiriAssistant({ isOpen, onClose }: SiriAssistantProps) {
           <div className="flex flex-col gap-1.5">
             {prompts.map((p, idx) => (
               <button
+                  type="button"
                 key={idx}
                 disabled={isThinking}
                 onClick={() => handleSelectQuestion(p.q, p.a)}
