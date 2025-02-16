@@ -216,6 +216,7 @@ export default function SpotlightSearch({ isOpen, onClose, onOpenWindow }: Spotl
               const isSelected = selectedIndex === idx;
               return (
                 <button
+                    type="button"
                   key={idx}
                   onClick={() => {
                     onOpenWindow(item.windowId);
