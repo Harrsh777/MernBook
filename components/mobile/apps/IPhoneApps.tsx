@@ -110,6 +110,7 @@ export function ProjectsApp() {
       <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-none">
         {tags.map((tag) => (
           <button
+              type="button"
             key={tag}
             onClick={() => {
               iosHaptics.tap();
@@ -460,6 +461,7 @@ export function TerminalApp() {
       <div className="flex gap-2 overflow-x-auto py-2 border-b border-white/10 scrollbar-none">
         {["help", "projects", "skills", "certs", "contact", "clear"].map((c) => (
           <button
+              type="button"
             key={c}
             onClick={() => {
               iosHaptics.tap();
@@ -610,6 +612,7 @@ export function MusicApp() {
           <SkipBack className="w-7 h-7" />
         </button>
         <button
+            type="button"
           onClick={togglePlay}
           className="w-16 h-16 rounded-full bg-white text-black flex items-center justify-center shadow-2xl active:scale-95 transition-all"
         >
@@ -708,6 +711,7 @@ export function MessagesApp() {
       <div className="mx-4 mb-2 p-2.5 bg-white/5 border border-white/10 rounded-xl flex items-center justify-between">
         <span className="text-xs text-white/80 truncate">{email}</span>
         <button
+            type="button"
           onClick={copyEmail}
           className="px-2 py-1 rounded bg-white/10 text-[10px] font-semibold text-blue-400 flex items-center gap-1"
         >
@@ -861,6 +865,7 @@ export function SettingsApp({
         <div className="grid grid-cols-3 gap-2.5">
           {wallpapers.map((wp) => (
             <button
+                type="button"
               key={wp.path}
               onClick={() => {
                 iosHaptics.tap();
@@ -927,6 +932,7 @@ export function CameraApp() {
       {/* Top Options Bar */}
       <div className="p-4 flex items-center justify-between text-xs text-white/80 z-10">
         <button
+            type="button"
           onClick={() => setFlash(!flash)}
           className={`p-2 rounded-full ${flash ? "bg-amber-400 text-black" : "bg-white/10 text-white"}`}
         >
@@ -959,6 +965,7 @@ export function CameraApp() {
           <Image src="/a.jpg" alt="Gallery" fill className="object-cover" />
         </div>
         <button
+            type="button"
           onClick={takePhoto}
           className="w-18 h-18 rounded-full border-4 border-white flex items-center justify-center p-1 active:scale-95 transition-transform"
         >
