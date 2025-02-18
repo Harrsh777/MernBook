@@ -59,6 +59,7 @@ export default function IPhoneControlCenter({
         <div className="flex justify-between items-center px-1 mb-2">
           <span className="text-xs font-semibold tracking-wider text-white/60 uppercase">Control Center</span>
           <button
+              type="button"
             onClick={() => {
               iosHaptics.tap();
               onClose();
@@ -74,6 +75,7 @@ export default function IPhoneControlCenter({
           {/* Connectivity 2x2 Pod */}
           <div className="p-3.5 bg-neutral-900/80 border border-white/10 rounded-3xl grid grid-cols-2 gap-3 shadow-xl">
             <button
+                type="button"
               onClick={() => {
                 iosHaptics.tap();
                 setWifiOn(!wifiOn);
@@ -86,6 +88,7 @@ export default function IPhoneControlCenter({
             </button>
 
             <button
+                type="button"
               onClick={() => {
                 iosHaptics.tap();
                 setBtOn(!btOn);
@@ -98,6 +101,7 @@ export default function IPhoneControlCenter({
             </button>
 
             <button
+                type="button"
               onClick={() => {
                 iosHaptics.tap();
                 setAirdropOn(!airdropOn);
@@ -110,6 +114,7 @@ export default function IPhoneControlCenter({
             </button>
 
             <button
+                type="button"
               onClick={() => {
                 iosHaptics.tap();
                 setFocusOn(!focusOn);
@@ -166,6 +171,7 @@ export default function IPhoneControlCenter({
         <div className="grid grid-cols-4 gap-3 pt-2">
           {/* Torch */}
           <button
+              type="button"
             onClick={() => {
               iosHaptics.tap();
               setTorchOn(!torchOn);
@@ -180,6 +186,7 @@ export default function IPhoneControlCenter({
 
           {/* Camera */}
           <button
+              type="button"
             onClick={() => {
               iosHaptics.tap();
               onClose();
@@ -193,6 +200,7 @@ export default function IPhoneControlCenter({
 
           {/* Lock Screen Trigger */}
           <button
+              type="button"
             onClick={() => {
               iosHaptics.lock();
               onClose();
@@ -206,6 +214,7 @@ export default function IPhoneControlCenter({
 
           {/* Close */}
           <button
+              type="button"
             onClick={() => {
               iosHaptics.tap();
               onClose();
