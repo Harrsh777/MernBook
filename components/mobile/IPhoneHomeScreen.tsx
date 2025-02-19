@@ -381,6 +381,7 @@ export default function IPhoneHomeScreen({
               <div className="grid grid-cols-4 gap-y-4 gap-x-2 py-2">
                 {pageOneApps.map((app) => (
                   <button
+                      type="button"
                     key={app.id}
                     onClick={() => handleAppClick(app.id)}
                     className="flex flex-col items-center gap-1 group active:scale-90 transition-transform cursor-pointer"
@@ -451,6 +452,7 @@ export default function IPhoneHomeScreen({
         {/* Page Dots Indicator (Swipe left & right) */}
         <div className="flex items-center justify-center gap-2.5 py-1 z-30 pointer-events-auto">
           <button
+              type="button"
             onClick={(e) => {
               e.stopPropagation();
               iosHaptics.tap();
@@ -462,6 +464,7 @@ export default function IPhoneHomeScreen({
             }`}
           />
           <button
+              type="button"
             onClick={(e) => {
               e.stopPropagation();
               iosHaptics.tap();
@@ -480,6 +483,7 @@ export default function IPhoneHomeScreen({
         <div className="bg-white/20 backdrop-blur-2xl border border-white/25 rounded-[32px] p-3 flex items-center justify-around shadow-2xl">
           {dockApps.map((app) => (
             <button
+                type="button"
               key={app.id}
               onClick={() => handleAppClick(app.id)}
               className="active:scale-90 transition-transform cursor-pointer"
