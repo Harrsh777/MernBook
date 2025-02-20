@@ -226,6 +226,7 @@ export default function IPhoneLockScreen({
         <div className="w-full flex items-center justify-between">
           {/* Flashlight Button */}
           <button
+              type="button"
             onClick={toggleTorch}
             onPointerDown={(e) => e.stopPropagation()}
             className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-200 backdrop-blur-2xl border shadow-xl active:scale-95 ${
@@ -240,6 +241,7 @@ export default function IPhoneLockScreen({
 
           {/* Camera Button */}
           <button
+              type="button"
             onClick={handleCameraClick}
             onPointerDown={(e) => e.stopPropagation()}
             className="w-12 h-12 rounded-full bg-black/30 hover:bg-black/40 text-white border border-white/20 flex items-center justify-center backdrop-blur-2xl shadow-xl transition-all active:scale-95"
