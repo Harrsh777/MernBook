@@ -108,6 +108,7 @@ export default function IPhoneView() {
                 {/* App Top Navigation Bar */}
                 <div className="pt-2 px-4 pb-2 bg-[#1c1c1e] border-b border-white/10 flex items-center justify-between shrink-0">
                   <button
+                      type="button"
                     onClick={handleCloseApp}
                     className="flex items-center gap-1 text-blue-400 text-sm font-medium active:opacity-60"
                   >
@@ -121,6 +122,7 @@ export default function IPhoneView() {
 
                   <div className="flex items-center gap-2">
                     <button
+                        type="button"
                       onClick={() => handleLock()}
                       className="text-xs text-white/50 hover:text-white"
                       title="Lock Device"
