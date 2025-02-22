@@ -85,6 +85,7 @@ export default function MobileSafariView() {
           </span>
         </div>
         <button
+            type="button"
           onClick={() => setActiveTab("home")}
           className="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-white/70"
         >
@@ -123,6 +124,7 @@ export default function MobileSafariView() {
                   </a>
                 </div>
                 <button
+                    type="button"
                   onClick={handleCopyEmail}
                   className="px-2.5 py-1 rounded-lg bg-white/10 text-[11px] font-medium text-white shrink-0 flex items-center gap-1"
                 >
@@ -139,6 +141,7 @@ export default function MobileSafariView() {
               </h2>
               <div className="grid grid-cols-2 gap-3">
                 <button
+                    type="button"
                   onClick={() => setActiveTab("projects")}
                   className="bg-[#252528] p-4 rounded-2xl border border-white/10 flex flex-col justify-between h-28 text-left hover:border-blue-500/50 transition-colors"
                 >
@@ -150,6 +153,7 @@ export default function MobileSafariView() {
                 </button>
 
                 <button
+                    type="button"
                   onClick={() => setActiveTab("experience")}
                   className="bg-[#252528] p-4 rounded-2xl border border-white/10 flex flex-col justify-between h-28 text-left hover:border-sky-500/50 transition-colors"
                 >
@@ -161,6 +165,7 @@ export default function MobileSafariView() {
                 </button>
 
                 <button
+                    type="button"
                   onClick={() => setActiveTab("certs")}
                   className="bg-[#252528] p-4 rounded-2xl border border-white/10 flex flex-col justify-between h-28 text-left hover:border-amber-500/50 transition-colors"
                 >
@@ -172,6 +177,7 @@ export default function MobileSafariView() {
                 </button>
 
                 <button
+                    type="button"
                   onClick={() => setActiveTab("blogs")}
                   className="bg-[#252528] p-4 rounded-2xl border border-white/10 flex flex-col justify-between h-28 text-left hover:border-emerald-500/50 transition-colors"
                 >
@@ -259,6 +265,7 @@ export default function MobileSafariView() {
       {/* 4. iOS Bottom Mobile Safari Tab Bar */}
       <div className="h-16 bg-[#1c1c1e] border-t border-white/10 px-4 flex items-center justify-around shrink-0 text-white/60">
         <button
+            type="button"
           onClick={() => setActiveTab("home")}
           className={`flex flex-col items-center gap-1 ${
             activeTab === "home" ? "text-blue-400 font-semibold" : "hover:text-white"
@@ -269,6 +276,7 @@ export default function MobileSafariView() {
         </button>
 
         <button
+            type="button"
           onClick={() => setActiveTab("projects")}
           className={`flex flex-col items-center gap-1 ${
             activeTab === "projects" ? "text-blue-400 font-semibold" : "hover:text-white"
@@ -279,6 +287,7 @@ export default function MobileSafariView() {
         </button>
 
         <button
+            type="button"
           onClick={() => setActiveTab("experience")}
           className={`flex flex-col items-center gap-1 ${
             activeTab === "experience" ? "text-blue-400 font-semibold" : "hover:text-white"
@@ -289,6 +298,7 @@ export default function MobileSafariView() {
         </button>
 
         <button
+            type="button"
           onClick={() => setActiveTab("certs")}
           className={`flex flex-col items-center gap-1 ${
             activeTab === "certs" ? "text-blue-400 font-semibold" : "hover:text-white"
@@ -299,6 +309,7 @@ export default function MobileSafariView() {
         </button>
 
         <button
+            type="button"
           onClick={() => setActiveTab("blogs")}
           className={`flex flex-col items-center gap-1 ${
             activeTab === "blogs" ? "text-blue-400 font-semibold" : "hover:text-white"
