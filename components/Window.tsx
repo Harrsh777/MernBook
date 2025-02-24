@@ -119,6 +119,7 @@ export default function Window({
         <div className="flex items-center gap-2 group">
           {/* Close Button (Red) */}
           <button
+              type="button"
             onClick={handleGenieClose}
             aria-label="Close window"
             className="w-3 h-3 rounded-full bg-[#ff5f56] hover:bg-[#ff3b30] flex items-center justify-center transition-colors cursor-pointer"
@@ -129,6 +130,7 @@ export default function Window({
           </button>
           {/* Minimize Button (Yellow Genie Effect) */}
           <button
+              type="button"
             onClick={handleGenieClose}
             aria-label="Minimize window"
             className="w-3 h-3 rounded-full bg-[#ffbd2e] hover:bg-[#ffcc00] flex items-center justify-center transition-colors cursor-pointer"
