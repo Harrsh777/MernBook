@@ -106,6 +106,7 @@ export default function ContactWindow() {
           </div>
 
           <button
+              type="button"
             onClick={handleCopyEmail}
             className="flex items-center gap-1 px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] font-medium text-white transition-colors shrink-0"
           >
