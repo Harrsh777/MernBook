@@ -99,6 +99,7 @@ export default function ExperienceWindow() {
               const isSelected = selectedIdx === idx;
               return (
                 <button
+                    type="button"
                   key={idx}
                   onClick={() => setSelectedIdx(idx)}
                   className={`w-full flex items-center justify-between p-2.5 rounded-xl text-left transition-all ${
