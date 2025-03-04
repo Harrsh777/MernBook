@@ -132,6 +132,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
           </div>
           <div className="flex flex-col gap-0.5">
             <button
+                type="button"
               onClick={() => setActiveFolder("Work")}
               className={`flex items-center gap-2.5 px-2 py-1.5 rounded-md font-medium text-left transition-colors ${
                 activeFolder === "Work" ? "bg-white/20 text-white shadow-sm" : "text-white/70 hover:bg-white/10"
@@ -141,6 +142,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
               <span>Work</span>
             </button>
             <button
+                type="button"
               onClick={() => {
                 setActiveFolder("Experience");
                 onOpenWindow?.("experience");
@@ -153,6 +155,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
               <span>Experience</span>
             </button>
             <button
+                type="button"
               onClick={() => {
                 setActiveFolder("Certifications");
                 onOpenWindow?.("certifications");
@@ -165,6 +168,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
               <span>Certifications</span>
             </button>
             <button
+                type="button"
               onClick={() => setActiveFolder("About me")}
               className={`flex items-center gap-2.5 px-2 py-1.5 rounded-md font-medium text-left transition-colors ${
                 activeFolder === "About me" ? "bg-white/20 text-white shadow-sm" : "text-white/70 hover:bg-white/10"
@@ -174,6 +178,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
               <span>About me</span>
             </button>
             <button
+                type="button"
               onClick={() => setActiveFolder("Resume")}
               className={`flex items-center gap-2.5 px-2 py-1.5 rounded-md font-medium text-left transition-colors ${
                 activeFolder === "Resume" ? "bg-white/20 text-white shadow-sm" : "text-white/70 hover:bg-white/10"
@@ -183,6 +188,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
               <span>Resume</span>
             </button>
             <button
+                type="button"
               onClick={() => {
                 setActiveFolder("Trash");
                 onOpenWindow?.("trash");
@@ -204,6 +210,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
           </div>
           <div className="flex flex-col gap-0.5">
             <button
+                type="button"
               onClick={() => {
                 setActiveFolder("Work");
                 onOpenWindow?.("projects");
@@ -214,6 +221,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
               <span className="truncate">ClinicOS</span>
             </button>
             <button
+                type="button"
               onClick={() => {
                 setActiveFolder("Work");
                 onOpenWindow?.("projects");
@@ -224,6 +232,7 @@ export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
               <span className="truncate">MoxSend</span>
             </button>
             <button
+                type="button"
               onClick={() => {
                 setActiveFolder("Work");
                 onOpenWindow?.("projects");
