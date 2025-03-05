@@ -148,6 +148,7 @@ export default function MusicWindow() {
           {/* Navigation Links */}
           <div className="flex flex-col gap-0.5">
             <button
+                type="button"
               onClick={() => setActiveTab("home")}
               className={`w-full px-2.5 py-1.5 rounded-lg flex items-center gap-2.5 font-medium transition-colors ${
                 activeTab === "home" ? "bg-rose-500/20 text-rose-400 font-semibold" : "hover:bg-white/5 text-white/80"
@@ -157,6 +158,7 @@ export default function MusicWindow() {
               <span>Home</span>
             </button>
             <button
+                type="button"
               onClick={() => setActiveTab("new")}
               className={`w-full px-2.5 py-1.5 rounded-lg flex items-center gap-2.5 font-medium transition-colors ${
                 activeTab === "new" ? "bg-rose-500/20 text-rose-400 font-semibold" : "hover:bg-white/5 text-white/80"
@@ -166,6 +168,7 @@ export default function MusicWindow() {
               <span>New</span>
             </button>
             <button
+                type="button"
               onClick={() => setActiveTab("radio")}
               className={`w-full px-2.5 py-1.5 rounded-lg flex items-center gap-2.5 font-medium transition-colors ${
                 activeTab === "radio" ? "bg-rose-500/20 text-rose-400 font-semibold" : "hover:bg-white/5 text-white/80"
@@ -329,6 +332,7 @@ export default function MusicWindow() {
               className="w-4 h-4 cursor-pointer hover:text-white"
             />
             <button
+                type="button"
               onClick={togglePlay}
               className="p-2 rounded-full bg-white text-black hover:scale-105 transition-transform shadow-md"
             >
