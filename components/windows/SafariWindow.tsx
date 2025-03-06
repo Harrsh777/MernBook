@@ -202,6 +202,7 @@ export default function SafariWindow() {
         {/* Nav Buttons */}
         <div className="flex items-center gap-2">
           <button
+              type="button"
             onClick={handleBack}
             disabled={historyIdx === 0}
             aria-label="Back"
@@ -210,6 +211,7 @@ export default function SafariWindow() {
             <ChevronLeft className="w-4 h-4" />
           </button>
           <button
+              type="button"
             onClick={handleForward}
             disabled={historyIdx >= history.length - 1}
             aria-label="Forward"
@@ -218,6 +220,7 @@ export default function SafariWindow() {
             <ChevronRight className="w-4 h-4" />
           </button>
           <button
+              type="button"
             onClick={handleRefresh}
             aria-label="Refresh"
             className="p-1 rounded hover:bg-white/10 transition-colors"
@@ -280,6 +283,7 @@ export default function SafariWindow() {
             const isSelected = selectedCategory === cat;
             return (
               <button
+                  type="button"
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
