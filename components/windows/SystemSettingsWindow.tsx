@@ -49,6 +49,7 @@ export default function SystemSettingsWindow() {
           <div className="flex flex-col gap-0.5">
             {sidebarNav.map((nav) => (
               <button
+                  type="button"
                 key={nav.id}
                 onClick={() => setActiveTab(nav.id as "about" | "appearance" | "network" | "sound")}
                 className={`w-full px-3 py-2 rounded-xl flex items-center gap-3 font-medium transition-all ${
@@ -138,6 +139,7 @@ export default function SystemSettingsWindow() {
               <div className="flex items-center gap-3">
                 {["blue", "purple", "rose", "amber", "emerald"].map((c) => (
                   <button
+                      type="button"
                     key={c}
                     onClick={() => setAccentColor(c)}
                     className={`w-8 h-8 rounded-full border-2 transition-all flex items-center justify-center ${
