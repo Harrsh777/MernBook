@@ -31,6 +31,7 @@ export default function TrashWindow({
 
         {trashedItems.length > 0 && (
           <button
+              type="button"
             onClick={onEmptyTrash}
             className="text-xs px-3 py-1.5 rounded-lg bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/30 transition-colors font-medium"
           >
@@ -66,6 +67,7 @@ export default function TrashWindow({
                 </div>
 
                 <button
+                    type="button"
                   onClick={() => onRestoreItem(item.id)}
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold shadow-sm transition-colors"
                 >
