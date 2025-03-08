@@ -1198,7 +1198,6 @@ export async function GET(request: NextRequest) {
         try {
           const companyJobs = await scrapeCompanyJobs(config);
           jobs.push(...companyJobs);
-          console.log(`Added ${companyJobs.length} jobs from ${config.name}`);
         } catch (error) {
           console.error(`Failed to scrape ${config.name}:`, error);
           // Continue with other companies
@@ -1246,7 +1245,6 @@ export async function POST() {
         console.log(`Scraping ${config.name}...`);
         const companyJobs = await scrapeCompanyJobs(config);
         jobs.push(...companyJobs);
-        console.log(`Added ${companyJobs.length} jobs from ${config.name}`);
       } catch (error) {
         console.error(`Failed to scrape ${config.name}:`, error);
         // Continue with other companies
