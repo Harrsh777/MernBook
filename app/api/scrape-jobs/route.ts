@@ -1009,7 +1009,6 @@ async function scrapeCompanyJobs(config: ScrapingConfig): Promise<JobListing[]> 
 
     while (currentPage <= maxPages) {
       const url = currentPage === 1 ? config.baseUrl : `${config.baseUrl}?page=${currentPage}`;
-      console.log(`Scraping ${config.name} page ${currentPage}: ${url}`);
       
       try {
         await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
