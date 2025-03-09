@@ -285,7 +285,6 @@ async function scrapeCompanyJobs(config: ScrapingConfig): Promise<JobListing[]> 
       await new Promise(resolve => setTimeout(resolve, 2000));
     }
 
-    console.log(`Scraped ${jobs.length} jobs from ${config.name}`);
     return jobs;
   } catch (error) {
     console.error(`Error scraping ${config.name}:`, error);
