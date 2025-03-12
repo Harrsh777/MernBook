@@ -165,7 +165,7 @@ const XpLoginScreen: React.FC<XpLoginScreenProps> = ({
                   <div className="relative flex justify-around pb-3 pt-3">
 
                     {/* Restart */}
-                    <button onClick={triggerRestart} className="flex flex-col items-center gap-1">
+                    <button type="button" onClick={triggerRestart} className="flex flex-col items-center gap-1">
                       <div className="w-10 h-10 flex items-center justify-center rounded-full 
                       bg-[linear-gradient(to_bottom,#5ade6a,#1b7a24)]
                       border border-[#094d17] text-white text-lg font-bold">
@@ -175,7 +175,7 @@ const XpLoginScreen: React.FC<XpLoginScreenProps> = ({
                     </button>
 
                     {/* Shutdown */}
-                    <button onClick={triggerShutdown} className="flex flex-col items-center gap-1">
+                    <button type="button" onClick={triggerShutdown} className="flex flex-col items-center gap-1">
                       <div className="w-10 h-10 flex items-center justify-center rounded-full 
                       bg-[linear-gradient(to_bottom,#ff4b4b,#8c0d0d)]
                       border border-[#5e0a0a] text-white text-lg font-bold">
