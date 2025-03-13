@@ -608,7 +608,7 @@ export function MusicApp() {
 
       {/* Controls */}
       <div className="flex items-center justify-center gap-8 w-full">
-        <button onClick={prevTrack} className="text-white/70 hover:text-white transition-colors">
+        <button type="button" onClick={prevTrack} className="text-white/70 hover:text-white transition-colors">
           <SkipBack className="w-7 h-7" />
         </button>
         <button
@@ -618,7 +618,7 @@ export function MusicApp() {
         >
           {isPlaying ? <Pause className="w-7 h-7 fill-current" /> : <Play className="w-7 h-7 fill-current ml-0.5" />}
         </button>
-        <button onClick={nextTrack} className="text-white/70 hover:text-white transition-colors">
+        <button type="button" onClick={nextTrack} className="text-white/70 hover:text-white transition-colors">
           <SkipForward className="w-7 h-7" />
         </button>
       </div>
@@ -802,29 +802,29 @@ export function CalculatorApp() {
 
       {/* Keypad Grid */}
       <div className="grid grid-cols-4 gap-3">
-        <button onClick={handleClear} className="h-16 rounded-full bg-[#a5a5a5] text-black text-xl font-medium">AC</button>
-        <button onClick={() => setDisplay(String(-parseFloat(display)))} className="h-16 rounded-full bg-[#a5a5a5] text-black text-xl font-medium">±</button>
-        <button onClick={() => setDisplay(String(parseFloat(display) / 100))} className="h-16 rounded-full bg-[#a5a5a5] text-black text-xl font-medium">%</button>
-        <button onClick={() => handleOp("÷")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">÷</button>
+        <button type="button" onClick={handleClear} className="h-16 rounded-full bg-[#a5a5a5] text-black text-xl font-medium">AC</button>
+        <button type="button" onClick={() => setDisplay(String(-parseFloat(display)))} className="h-16 rounded-full bg-[#a5a5a5] text-black text-xl font-medium">±</button>
+        <button type="button" onClick={() => setDisplay(String(parseFloat(display) / 100))} className="h-16 rounded-full bg-[#a5a5a5] text-black text-xl font-medium">%</button>
+        <button type="button" onClick={() => handleOp("÷")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">÷</button>
 
-        <button onClick={() => handleDigit("7")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">7</button>
-        <button onClick={() => handleDigit("8")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">8</button>
-        <button onClick={() => handleDigit("9")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">9</button>
-        <button onClick={() => handleOp("×")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">×</button>
+        <button type="button" onClick={() => handleDigit("7")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">7</button>
+        <button type="button" onClick={() => handleDigit("8")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">8</button>
+        <button type="button" onClick={() => handleDigit("9")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">9</button>
+        <button type="button" onClick={() => handleOp("×")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">×</button>
 
-        <button onClick={() => handleDigit("4")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">4</button>
-        <button onClick={() => handleDigit("5")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">5</button>
-        <button onClick={() => handleDigit("6")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">6</button>
-        <button onClick={() => handleOp("-")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">-</button>
+        <button type="button" onClick={() => handleDigit("4")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">4</button>
+        <button type="button" onClick={() => handleDigit("5")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">5</button>
+        <button type="button" onClick={() => handleDigit("6")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">6</button>
+        <button type="button" onClick={() => handleOp("-")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">-</button>
 
-        <button onClick={() => handleDigit("1")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">1</button>
-        <button onClick={() => handleDigit("2")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">2</button>
-        <button onClick={() => handleDigit("3")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">3</button>
-        <button onClick={() => handleOp("+")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">+</button>
+        <button type="button" onClick={() => handleDigit("1")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">1</button>
+        <button type="button" onClick={() => handleDigit("2")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">2</button>
+        <button type="button" onClick={() => handleDigit("3")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">3</button>
+        <button type="button" onClick={() => handleOp("+")} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">+</button>
 
-        <button onClick={() => handleDigit("0")} className="col-span-2 h-16 rounded-full bg-[#333] text-white text-2xl font-medium text-left pl-7">0</button>
-        <button onClick={() => handleDigit(".")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">.</button>
-        <button onClick={handleEquals} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">=</button>
+        <button type="button" onClick={() => handleDigit("0")} className="col-span-2 h-16 rounded-full bg-[#333] text-white text-2xl font-medium text-left pl-7">0</button>
+        <button type="button" onClick={() => handleDigit(".")} className="h-16 rounded-full bg-[#333] text-white text-2xl font-medium">.</button>
+        <button type="button" onClick={handleEquals} className="h-16 rounded-full bg-[#ff9f0a] text-white text-2xl font-medium">=</button>
       </div>
     </div>
   );
@@ -939,7 +939,7 @@ export function CameraApp() {
           <Sparkles className="w-4 h-4" />
         </button>
         <span className="font-semibold text-xs tracking-widest uppercase">PHOTO</span>
-        <button className="p-2 rounded-full bg-white/10 text-white">
+        <button type="button" className="p-2 rounded-full bg-white/10 text-white">
           <Settings className="w-4 h-4" />
         </button>
       </div>
@@ -971,7 +971,7 @@ export function CameraApp() {
         >
           <div className="w-full h-full rounded-full bg-white active:bg-neutral-300 transition-colors" />
         </button>
-        <button onClick={() => iosHaptics.tap()} className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white">
+        <button type="button" onClick={() => iosHaptics.tap()} className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white">
           <RefreshCw className="w-5 h-5" />
         </button>
       </div>
