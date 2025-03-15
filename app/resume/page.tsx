@@ -77,13 +77,13 @@ export default function ResumePage() {
 
               {/* Social Links */}
               <div className="flex justify-center gap-4 mt-6 pt-6 border-t border-gray-700/50">
-                <button className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
+                <button type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
                   <FaLinkedin className="text-blue-400" />
                 </button>
-                <button className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
+                <button type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
                   <FaGithub className="text-white" />
                 </button>
-                <button className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
+                <button type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
                   <FaFilePdf className="text-red-400" />
                 </button>
               </div>
