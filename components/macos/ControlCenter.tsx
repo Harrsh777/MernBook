@@ -170,12 +170,12 @@ export default function ControlCenter({
           </button>
 
           {/* Stage Manager Circle */}
-          <button className="w-12 h-12 rounded-full bg-white/15 border border-white/20 hover:bg-white/25 text-white flex items-center justify-center shrink-0 shadow-sm transition-all backdrop-blur-md">
+          <button type="button" className="w-12 h-12 rounded-full bg-white/15 border border-white/20 hover:bg-white/25 text-white flex items-center justify-center shrink-0 shadow-sm transition-all backdrop-blur-md">
             <LayoutGrid className="w-5 h-5" />
           </button>
 
           {/* Screen Mirroring Circle */}
-          <button className="w-12 h-12 rounded-full bg-white/15 border border-white/20 hover:bg-white/25 text-white flex items-center justify-center shrink-0 shadow-sm transition-all backdrop-blur-md">
+          <button type="button" className="w-12 h-12 rounded-full bg-white/15 border border-white/20 hover:bg-white/25 text-white flex items-center justify-center shrink-0 shadow-sm transition-all backdrop-blur-md">
             <Cast className="w-5 h-5" />
           </button>
         </div>
@@ -298,7 +298,7 @@ export default function ControlCenter({
 
         {/* Bottom Edit Controls Pill */}
         <div className="flex justify-center pt-1">
-          <button className="px-4 py-1.5 rounded-full bg-white/15 border border-white/20 text-xs text-white/90 font-medium hover:bg-white/25 transition-colors">
+          <button type="button" className="px-4 py-1.5 rounded-full bg-white/15 border border-white/20 text-xs text-white/90 font-medium hover:bg-white/25 transition-colors">
             Edit Controls
           </button>
         </div>
