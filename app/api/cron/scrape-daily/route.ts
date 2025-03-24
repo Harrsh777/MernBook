@@ -296,7 +296,6 @@ async function scrapeCompanyJobs(config: ScrapingConfig): Promise<JobListing[]> 
 
 export async function GET() {
   try {
-    console.log('Starting scheduled job scraping...');
     
     const allJobs: JobListing[] = [];
     
