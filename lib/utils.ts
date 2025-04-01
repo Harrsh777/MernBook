@@ -47,3 +47,7 @@ export function sleep(ms: number) {
 export function capitalize(text: string) {
   return text.charAt(0).toUpperCase() + text.slice(1)
 }
+
+export function pluralize(count: number, singular: string, plural = `${singular}s`) {
+  return count === 1 ? singular : plural
+}
