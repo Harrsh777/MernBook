@@ -51,3 +51,7 @@ export function capitalize(text: string) {
 export function pluralize(count: number, singular: string, plural = `${singular}s`) {
   return count === 1 ? singular : plural
 }
+
+export function unique<T>(items: readonly T[]): T[] {
+  return Array.from(new Set(items))
+}
