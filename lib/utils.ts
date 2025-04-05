@@ -55,3 +55,12 @@ export function pluralize(count: number, singular: string, plural = `${singular}
 export function unique<T>(items: readonly T[]): T[] {
   return Array.from(new Set(items))
 }
+
+export function initials(name: string, max = 2) {
+  return name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, max)
+    .map((part) => part[0].toUpperCase())
+    .join("")
+}
