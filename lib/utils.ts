@@ -64,3 +64,11 @@ export function initials(name: string, max = 2) {
     .map((part) => part[0].toUpperCase())
     .join("")
 }
+
+export function groupBy<T, K extends string | number>(items: readonly T[], getKey: (item: T) => K) {
+  return items.reduce((acc, item) => {
+    const key = getKey(item)
+    ;(acc[key] ||= []).push(item)
+    return acc
+  }, {} as Record<K, T[]>)
+}
