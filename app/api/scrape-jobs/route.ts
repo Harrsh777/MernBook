@@ -1231,7 +1231,6 @@ export async function GET(request: NextRequest) {
 
 export async function POST() {
   try {
-    console.log('Starting job scraping...');
     
     const jobs: JobListing[] = [];
     
