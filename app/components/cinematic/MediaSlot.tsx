@@ -14,7 +14,6 @@ export default function MediaSlot({
   src,
   alt = "",
   label = "IMAGE",
-  file = "your-image.jpg",
   className = "",
   priority = false,
   mono = false,
