@@ -11,7 +11,6 @@ import {
   Lock,
   Moon,
   Flashlight,
-  Calculator,
   Camera,
   X,
 } from "lucide-react";
