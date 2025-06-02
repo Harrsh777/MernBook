@@ -23,7 +23,6 @@ import {
   Code2,
   Send,
   Sparkles,
-  SlidersHorizontal,
   ChevronRight,
   ShieldCheck,
   Zap,
