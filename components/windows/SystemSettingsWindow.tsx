@@ -4,8 +4,6 @@ import React, { useState } from "react";
 import Image from "next/image";
 import {
   Wifi,
-  Bluetooth,
-  Globe,
   Palette,
   Monitor,
   Volume2,
