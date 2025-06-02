@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronLeft, Share2, MoreHorizontal } from "lucide-react";
+import { ChevronLeft } from "lucide-react";
 import { iosHaptics } from "@/lib/iosHaptics";
 
 import IPhoneLockScreen from "./IPhoneLockScreen";
