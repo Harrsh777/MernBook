@@ -5,9 +5,7 @@ import Image from "next/image";
 import {
   Wifi,
   Palette,
-  Monitor,
   Volume2,
-  Lock,
   Cpu,
   HardDrive,
   Cloud,
