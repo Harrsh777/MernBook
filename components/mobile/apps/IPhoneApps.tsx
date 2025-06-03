@@ -5,9 +5,6 @@ import Image from "next/image";
 import {
   ExternalLink,
   Github,
-  FileText,
-  Terminal as TerminalIcon,
-  Music,
   Calculator,
   MessageCircle,
   Settings,
