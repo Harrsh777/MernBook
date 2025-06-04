@@ -19,9 +19,6 @@ import {
   Sparkles,
   RefreshCw,
   Globe,
-  Bell,
-  Smartphone,
-  Info,
 } from "lucide-react";
 import { iosHaptics } from "@/lib/iosHaptics";
 
