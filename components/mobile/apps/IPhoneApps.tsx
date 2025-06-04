@@ -5,10 +5,7 @@ import Image from "next/image";
 import {
   ExternalLink,
   Github,
-  Calculator,
-  MessageCircle,
   Settings,
-  Camera,
   Play,
   Pause,
   SkipForward,
