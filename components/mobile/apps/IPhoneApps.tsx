@@ -506,7 +506,7 @@ export function TerminalApp() {
 export function MusicApp() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTrackIdx, setCurrentTrackIdx] = useState(0);
-  const [progress, setProgress] = useState(30);
+  const [progress] = useState(30);
 
   const playlist = [
     {
