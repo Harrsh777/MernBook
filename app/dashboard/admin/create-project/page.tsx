@@ -78,7 +78,7 @@ export default function CreateProjectPage() {
         <form onSubmit={onSubmit} className="mt-8 space-y-4">
           <div className="space-y-2">
             <label className="text-xs font-medium text-white/70">Title</label>
-            <input
+            <input aria-label="Project title"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               className="w-full h-12 rounded-2xl bg-black/30 border border-white/10 px-4 focus:outline-none focus:ring-2 focus:ring-purple-500/40"
@@ -87,7 +87,7 @@ export default function CreateProjectPage() {
           </div>
           <div className="space-y-2">
             <label className="text-xs font-medium text-white/70">Description</label>
-            <textarea
+            <textarea aria-label="Project description"
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               className="w-full min-h-28 rounded-2xl bg-black/30 border border-white/10 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500/40"
@@ -97,7 +97,7 @@ export default function CreateProjectPage() {
 
           <div className="space-y-2">
             <label className="text-xs font-medium text-white/70">Assign client</label>
-            <select
+            <select aria-label="Client"
               value={clientId}
               onChange={(e) => setClientId(e.target.value)}
               className="w-full h-12 rounded-2xl bg-black/30 border border-white/10 px-4 focus:outline-none focus:ring-2 focus:ring-purple-500/40"
@@ -122,7 +122,7 @@ export default function CreateProjectPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="space-y-2">
               <label className="text-xs font-medium text-white/70">Deadline</label>
-              <input
+              <input aria-label="Deadline"
                 value={deadline}
                 onChange={(e) => setDeadline(e.target.value)}
                 type="date"
@@ -131,7 +131,7 @@ export default function CreateProjectPage() {
             </div>
             <div className="space-y-2">
               <label className="text-xs font-medium text-white/70">Price (₹)</label>
-              <input
+              <input aria-label="Price"
                 value={price}
                 onChange={(e) => setPrice(Number(e.target.value))}
                 type="number"
