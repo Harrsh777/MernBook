@@ -47,7 +47,7 @@ export default function CreateClientPage() {
         <form onSubmit={onSubmit} className="mt-8 space-y-4">
           <div className="space-y-2">
             <label className="text-xs font-medium text-white/70">Name</label>
-            <input
+            <input aria-label="Client name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               className="w-full h-12 rounded-2xl bg-black/30 border border-white/10 px-4 focus:outline-none focus:ring-2 focus:ring-purple-500/40"
@@ -56,7 +56,7 @@ export default function CreateClientPage() {
           </div>
           <div className="space-y-2">
             <label className="text-xs font-medium text-white/70">Email</label>
-            <input
+            <input aria-label="Client email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               type="email"
@@ -66,7 +66,7 @@ export default function CreateClientPage() {
           </div>
           <div className="space-y-2">
             <label className="text-xs font-medium text-white/70">Temporary password</label>
-            <input
+            <input aria-label="Client password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               type="password"
