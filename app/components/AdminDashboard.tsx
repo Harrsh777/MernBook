@@ -695,7 +695,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                     <label className="block text-sm font-medium text-slate-700 mb-2">
                                         Client Name
                                     </label>
-                                    <input
+                                    <input aria-label="Client name"
                                         type="text"
                                         value={clientData.client_name || ''}
                                         onChange={(e) =>
@@ -711,7 +711,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                     <label className="block text-sm font-medium text-slate-700 mb-2">
                                         Project Name
                                     </label>
-                                    <input
+                                    <input aria-label="Project name"
                                         type="text"
                                         value={clientData.project_name || ''}
                                         onChange={(e) =>
@@ -727,7 +727,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                     <label className="block text-sm font-medium text-slate-700 mb-2">
                                         Total Amount
                                     </label>
-                                    <input
+                                    <input aria-label="Total project amount"
                                         type="number"
                                         value={clientData.total_project_amount || 0}
                                         onChange={(e) =>
@@ -743,7 +743,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                     <label className="block text-sm font-medium text-slate-700 mb-2">
                                         Amount Paid
                                     </label>
-                                    <input
+                                    <input aria-label="Amount paid"
                                         type="number"
                                         value={clientData.amount_paid || 0}
                                         onChange={(e) =>
@@ -759,7 +759,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                     <label className="block text-sm font-medium text-slate-700 mb-2">
                                         Status
                                     </label>
-                                    <select
+                                    <select aria-label="Project status"
                                         value={clientData.project_status || 'Planning'}
                                         onChange={(e) =>
                                             setClientData({
@@ -864,7 +864,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                 </h3>
                                 <label className="bg-slate-900 text-white px-4 py-2 rounded-lg text-sm hover:bg-slate-800 transition-colors cursor-pointer">
                                     {uploading ? 'Uploading...' : '+ Upload'}
-                                    <input
+                                    <input aria-label="Upload image"
                                         type="file"
                                         accept="image/*"
                                         onChange={handleFileUpload}
@@ -909,7 +909,7 @@ function UpdateForm({
         <form onSubmit={handleSubmit} className="bg-slate-50 p-4 rounded-lg space-y-4 mb-6">
             <div>
                 <label className="block text-sm font-medium text-slate-700 mb-2">Title</label>
-                <input
+                <input aria-label="Update title"
                     type="text"
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
@@ -921,7 +921,7 @@ function UpdateForm({
                 <label className="block text-sm font-medium text-slate-700 mb-2">
                     Description
                 </label>
-                <textarea
+                <textarea aria-label="Update description"
                     value={description}
                     onChange={(e) => setDescription(e.target.value)}
                     rows={4}
@@ -933,7 +933,7 @@ function UpdateForm({
                 <label className="block text-sm font-medium text-slate-700 mb-2">
                     Links (one per line)
                 </label>
-                <textarea
+                <textarea aria-label="Update links"
                     value={links}
                     onChange={(e) => setLinks(e.target.value)}
                     rows={3}
