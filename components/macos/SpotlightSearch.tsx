@@ -192,7 +192,7 @@ export default function SpotlightSearch({ isOpen, onClose, onOpenWindow }: Spotl
         {/* Spotlight Search Bar */}
         <div className="p-4 border-b border-white/15 flex items-center gap-3">
           <Search className="w-5 h-5 text-white/70 shrink-0" />
-          <input
+          <input aria-label="Spotlight search"
             ref={inputRef}
             type="text"
             value={query}
