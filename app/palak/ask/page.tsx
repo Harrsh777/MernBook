@@ -94,7 +94,7 @@ export default function AskPage() {
             <p className="text-[#b76e79]/80 text-sm mb-4">
               Why not, Gulla? Write at least {MIN_WORDS.toLocaleString()} words. I love you with all my heart — then you can still say Yes.
             </p>
-            <textarea
+            <textarea aria-label="Your reason"
               value={reason}
               onChange={(e) => {
                 setReason(e.target.value);
