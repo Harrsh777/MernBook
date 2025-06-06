@@ -184,7 +184,7 @@ export default function SiriAssistant({ isOpen, onClose }: SiriAssistantProps) {
 
         {/* Custom Input Search Form */}
         <form onSubmit={handleCustomSubmit} className="flex items-center gap-2">
-          <input
+          <input aria-label="Ask Siri"
             type="text"
             value={customInput}
             onChange={(e) => setCustomInput(e.target.value)}
