@@ -270,7 +270,7 @@ export default function TerminalWindow() {
       {/* Input Prompt Form */}
       <form onSubmit={handleCommandSubmit} className="flex items-center gap-2 mt-4 pt-2 border-t border-white/10">
         <span className="text-emerald-400 font-bold">harsh %</span>
-        <input
+        <input aria-label="Terminal input"
           ref={inputRef}
           type="text"
           value={inputVal}
