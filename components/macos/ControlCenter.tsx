@@ -188,7 +188,7 @@ export default function ControlCenter({
           </div>
           <div className="flex items-center gap-2">
             <Sun className="w-3.5 h-3.5 text-white/70 shrink-0" />
-            <input
+            <input aria-label="Display brightness"
               type="range"
               min="10"
               max="100"
@@ -208,7 +208,7 @@ export default function ControlCenter({
           </div>
           <div className="flex items-center gap-2">
             <Volume2 className="w-3.5 h-3.5 text-white/70 shrink-0" />
-            <input
+            <input aria-label="Sound volume"
               type="range"
               min="0"
               max="100"
