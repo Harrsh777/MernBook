@@ -142,7 +142,7 @@ export default function IPhoneControlCenter({
           {/* Brightness Vertical Slider */}
           <div className="p-3.5 bg-neutral-900/80 border border-white/10 rounded-3xl flex items-center justify-between shadow-xl">
             <Sun className="w-5 h-5 text-amber-400 shrink-0" />
-            <input
+            <input aria-label="Brightness"
               type="range"
               min="20"
               max="100"
@@ -155,7 +155,7 @@ export default function IPhoneControlCenter({
           {/* Volume Vertical Slider */}
           <div className="p-3.5 bg-neutral-900/80 border border-white/10 rounded-3xl flex items-center justify-between shadow-xl">
             <Volume2 className="w-5 h-5 text-blue-400 shrink-0" />
-            <input
+            <input aria-label="Volume"
               type="range"
               min="0"
               max="100"
