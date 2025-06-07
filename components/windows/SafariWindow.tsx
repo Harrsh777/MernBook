@@ -233,7 +233,7 @@ export default function SafariWindow() {
         <form onSubmit={handleAddressSubmit} className="flex-1 max-w-xl">
           <div className="bg-white/10 border border-white/15 rounded-lg px-3 py-1 flex items-center gap-2 text-xs text-white/90 shadow-inner">
             <Lock className="w-3 h-3 text-emerald-400 shrink-0" />
-            <input
+            <input aria-label="Address bar"
               type="text"
               value={addressBar}
               onChange={(e) => {
