@@ -230,7 +230,7 @@ function AddJobForm({ onAdded }: { onAdded: () => void }) {
       </div>
       <div className="space-y-1 md:col-span-2">
         <Label>Notes</Label>
-        <textarea
+        <textarea aria-label="Job notes"
           value={notes}
           onChange={(e) => setNotes(e.target.value)}
           rows={2}
@@ -313,7 +313,7 @@ function JobEditor({
       </div>
       <div className="space-y-1">
         <Label>Notes</Label>
-        <textarea
+        <textarea aria-label="Job notes"
           value={notes}
           onChange={(e) => setNotes(e.target.value)}
           rows={3}
@@ -394,7 +394,7 @@ function TimelineAdd({
         onChange={(e) => setTitle(e.target.value)}
         required
       />
-      <textarea
+      <textarea aria-label="Note"
         placeholder="Note (optional)"
         value={body}
         onChange={(e) => setBody(e.target.value)}
