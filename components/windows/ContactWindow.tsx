@@ -141,7 +141,7 @@ export default function ContactWindow() {
           ) : (
             <>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                <input
+                <input aria-label="Your name"
                   type="text"
                   required
                   value={senderName}
@@ -149,7 +149,7 @@ export default function ContactWindow() {
                   placeholder="Your Name (Optional)"
                   className="bg-white/10 border border-white/15 rounded-xl px-3 py-2 text-xs text-white placeholder-white/40 focus:outline-none focus:border-white/30"
                 />
-                <input
+                <input aria-label="Your email"
                   type="email"
                   required
                   value={senderEmail}
@@ -159,7 +159,7 @@ export default function ContactWindow() {
                 />
               </div>
 
-              <textarea
+              <textarea aria-label="Message"
                 required
                 rows={2}
                 value={message}
