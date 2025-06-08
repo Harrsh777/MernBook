@@ -364,7 +364,7 @@ export default function MusicWindow() {
             {/* Scrubber Bar */}
             <div className="w-full flex items-center gap-2 mt-1">
               <span className="text-[9px] text-white/40 font-mono">{formatTime(currentTime)}</span>
-              <input
+              <input aria-label="Seek position"
                 type="range"
                 min="0"
                 max={duration || 180}
@@ -379,7 +379,7 @@ export default function MusicWindow() {
           {/* Volume Control */}
           <div className="flex items-center gap-2 text-white/70">
             <Volume2 className="w-3.5 h-3.5 shrink-0" />
-            <input
+            <input aria-label="Volume"
               type="range"
               min="0"
               max="1"
