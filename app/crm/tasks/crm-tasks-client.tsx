@@ -329,7 +329,7 @@ function CreateTaskDialog({
           </div>
           <div className="space-y-1">
             <Label>Description</Label>
-            <textarea
+            <textarea aria-label="Task description"
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               rows={3}
