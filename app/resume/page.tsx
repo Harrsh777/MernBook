@@ -77,13 +77,13 @@ export default function ResumePage() {
 
               {/* Social Links */}
               <div className="flex justify-center gap-4 mt-6 pt-6 border-t border-gray-700/50">
-                <button type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
+                <button aria-label="LinkedIn profile" type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
                   <FaLinkedin className="text-blue-400" />
                 </button>
-                <button type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
+                <button aria-label="GitHub profile" type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
                   <FaGithub className="text-white" />
                 </button>
-                <button type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
+                <button aria-label="Download resume PDF" type="button" className="p-2 bg-gray-700/50 rounded-lg hover:bg-gray-600/50 transition-colors">
                   <FaFilePdf className="text-red-400" />
                 </button>
               </div>
@@ -149,7 +149,7 @@ export default function ResumePage() {
                   transition={{ delay: 0.3 }}
                 >
                   <div className="flex items-center gap-2 bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 rounded-lg p-2">
-                    <button
+                    <button aria-label="Zoom out"
                         type="button"
                       onClick={handleZoomOut}
                       className="p-2 text-white hover:bg-gray-700/50 rounded-lg transition-all duration-200 hover:scale-105"
@@ -162,7 +162,7 @@ export default function ResumePage() {
                       {zoom}%
                     </span>
                     
-                    <button
+                    <button aria-label="Zoom in"
                         type="button"
                       onClick={handleZoomIn}
                       className="p-2 text-white hover:bg-gray-700/50 rounded-lg transition-all duration-200 hover:scale-105"
