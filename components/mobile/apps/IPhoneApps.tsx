@@ -481,7 +481,7 @@ export function TerminalApp() {
         className="flex items-center gap-2 pt-2 border-t border-white/10"
       >
         <span className="text-blue-400 font-bold shrink-0">harsh:~$</span>
-        <input
+        <input aria-label="Terminal command"
           type="text"
           value={inputVal}
           onChange={(e) => setInputVal(e.target.value)}
@@ -710,7 +710,7 @@ export function MessagesApp() {
         onSubmit={sendMessage}
         className="p-3 bg-[#161618] border-t border-white/10 flex items-center gap-2"
       >
-        <input
+        <input aria-label="Message"
           type="text"
           value={inputText}
           onChange={(e) => setInputText(e.target.value)}
