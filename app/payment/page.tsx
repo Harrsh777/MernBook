@@ -145,7 +145,7 @@ const BuyBookPage = () => {
                       <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-purple-400">
                         <FiUser />
                       </div>
-                      <input
+                      <input aria-label="Full Name"
                         type="text"
                         name="name"
                         value={formData.name}
@@ -160,7 +160,7 @@ const BuyBookPage = () => {
                       <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-purple-400">
                         <FiMail />
                       </div>
-                      <input
+                      <input aria-label="Email Address"
                         type="email"
                         name="email"
                         value={formData.email}
@@ -175,7 +175,7 @@ const BuyBookPage = () => {
                       <div className="absolute inset-y-0 left-0 pl-3 pt-3 flex items-start pointer-events-none text-purple-400">
                         <FiHome />
                       </div>
-                      <textarea
+                      <textarea aria-label="Shipping Address"
                         name="address"
                         value={formData.address}
                         onChange={handleChange}
