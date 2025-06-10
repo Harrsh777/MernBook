@@ -60,7 +60,7 @@ export default function PWAInstaller() {
               </p>
             </div>
           </div>
-          <button
+          <button aria-label="Dismiss install prompt"
               type="button"
             onClick={handleDismiss}
             className="p-1 rounded-full hover:bg-white/10 text-white/50 hover:text-white shrink-0"
