@@ -593,7 +593,7 @@ export function MusicApp() {
 
       {/* Controls */}
       <div className="flex items-center justify-center gap-8 w-full">
-        <button type="button" onClick={prevTrack} className="text-white/70 hover:text-white transition-colors">
+        <button aria-label="Previous track" type="button" onClick={prevTrack} className="text-white/70 hover:text-white transition-colors">
           <SkipBack className="w-7 h-7" />
         </button>
         <button
@@ -603,7 +603,7 @@ export function MusicApp() {
         >
           {isPlaying ? <Pause className="w-7 h-7 fill-current" /> : <Play className="w-7 h-7 fill-current ml-0.5" />}
         </button>
-        <button type="button" onClick={nextTrack} className="text-white/70 hover:text-white transition-colors">
+        <button aria-label="Next track" type="button" onClick={nextTrack} className="text-white/70 hover:text-white transition-colors">
           <SkipForward className="w-7 h-7" />
         </button>
       </div>
@@ -924,7 +924,7 @@ export function CameraApp() {
           <Sparkles className="w-4 h-4" />
         </button>
         <span className="font-semibold text-xs tracking-widest uppercase">PHOTO</span>
-        <button type="button" className="p-2 rounded-full bg-white/10 text-white">
+        <button aria-label="Settings" type="button" className="p-2 rounded-full bg-white/10 text-white">
           <Settings className="w-4 h-4" />
         </button>
       </div>
