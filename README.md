@@ -24,6 +24,16 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 Copy `.env.example` to `.env.local` and fill in the values. Supabase, EmailJS and Resend credentials are required for the CRM, contact form and invoice emails to work.
 
+## Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server (Turbopack) |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Run ESLint |
+| `npm run cron` | Start the daily job-scraping scheduler |
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
