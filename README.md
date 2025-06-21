@@ -34,6 +34,13 @@ Copy `.env.example` to `.env.local` and fill in the values. Supabase, EmailJS an
 | `npm run lint` | Run ESLint |
 | `npm run cron` | Start the daily job-scraping scheduler |
 
+## Project Structure
+
+- `app/` - Next.js App Router pages, API routes and page-level components
+- `app/api/crm/` - CRM endpoints (projects, tasks, invoices, finance)
+- `components/` - shared UI, including the macOS and iPhone style desktop
+- `lib/` - Supabase clients, CRM helpers and shared utilities
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
