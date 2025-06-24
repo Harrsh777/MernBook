@@ -16,6 +16,9 @@ export function formatCurrency(amount: number, currency = "INR", locale = "en-IN
   }).format(amount)
 }
 
+/**
+ * Formats a date-like value, returning an empty string for invalid input.
+ */
 export function formatDate(
   value: string | number | Date,
   locale = "en-IN",
