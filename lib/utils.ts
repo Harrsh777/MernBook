@@ -29,6 +29,9 @@ export function formatDate(
   return new Intl.DateTimeFormat(locale, options).format(date)
 }
 
+/**
+ * Restricts a number to the inclusive range [min, max].
+ */
 export function clamp(value: number, min: number, max: number) {
   return Math.min(Math.max(value, min), max)
 }
