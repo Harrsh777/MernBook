@@ -5,6 +5,9 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
+/**
+ * Formats a number as currency, defaulting to whole Indian rupees.
+ */
 export function formatCurrency(amount: number, currency = "INR", locale = "en-IN") {
   return new Intl.NumberFormat(locale, {
     style: "currency",
