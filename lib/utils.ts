@@ -44,6 +44,9 @@ export function truncate(text: string, maxLength: number, suffix = "…") {
   return text.slice(0, Math.max(0, maxLength - suffix.length)).trimEnd() + suffix
 }
 
+/**
+ * Converts text to a lowercase, hyphen-separated URL slug.
+ */
 export function slugify(text: string) {
   return text
     .toLowerCase()
