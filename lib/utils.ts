@@ -55,6 +55,9 @@ export function slugify(text: string) {
     .replace(/^-+|-+$/g, "")
 }
 
+/**
+ * Resolves after the given number of milliseconds.
+ */
 export function sleep(ms: number) {
   return new Promise<void>((resolve) => setTimeout(resolve, ms))
 }
