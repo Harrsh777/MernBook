@@ -69,6 +69,9 @@ export function capitalize(text: string) {
   return text.charAt(0).toUpperCase() + text.slice(1)
 }
 
+/**
+ * Returns the singular form when count is 1, otherwise the plural form.
+ */
 export function pluralize(count: number, singular: string, plural = `${singular}s`) {
   return count === 1 ? singular : plural
 }
