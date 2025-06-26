@@ -95,6 +95,9 @@ export function initials(name: string, max = 2) {
     .join("")
 }
 
+/**
+ * Groups items into an object keyed by the value returned from getKey.
+ */
 export function groupBy<T, K extends string | number>(items: readonly T[], getKey: (item: T) => K) {
   return items.reduce((acc, item) => {
     const key = getKey(item)
