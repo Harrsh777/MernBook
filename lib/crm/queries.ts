@@ -233,6 +233,9 @@ export async function fetchCrmProjectDetail(
   };
 }
 
+/**
+ * Lists all CRM projects, most recently updated first.
+ */
 export async function fetchCrmProjectList(admin: Admin): Promise<CrmProjectRow[]> {
   const { data: projectRows, error } = await admin
     .from("projects")
