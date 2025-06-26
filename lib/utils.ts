@@ -83,6 +83,9 @@ export function unique<T>(items: readonly T[]): T[] {
   return Array.from(new Set(items))
 }
 
+/**
+ * Builds up to max uppercase initials from a full name.
+ */
 export function initials(name: string, max = 2) {
   return name
     .split(/\s+/)
