@@ -76,6 +76,9 @@ export function pluralize(count: number, singular: string, plural = `${singular}
   return count === 1 ? singular : plural
 }
 
+/**
+ * Returns the items with duplicates removed, keeping first occurrences.
+ */
 export function unique<T>(items: readonly T[]): T[] {
   return Array.from(new Set(items))
 }
