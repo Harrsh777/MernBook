@@ -192,6 +192,9 @@ export type CrmProjectDetail = {
   }[];
 };
 
+/**
+ * Loads a single CRM project by id, or null when it does not exist.
+ */
 export async function fetchCrmProjectDetail(
   admin: Admin,
   id: string
