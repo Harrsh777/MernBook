@@ -97,6 +97,9 @@ export async function fetchCrmChart(admin: Admin) {
   return points;
 }
 
+/**
+ * Returns the most recent project activity events, capped at limit.
+ */
 export async function fetchCrmActivity(
   admin: Admin,
   limit: number
