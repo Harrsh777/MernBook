@@ -2,6 +2,9 @@ import { getSupabaseAdmin } from "@/lib/supabase-client";
 
 type Admin = ReturnType<typeof getSupabaseAdmin>;
 
+/**
+ * Computes the headline CRM dashboard stats for the current month.
+ */
 export async function fetchCrmStats(admin: Admin) {
   const startOfMonth = new Date();
   startOfMonth.setDate(1);
