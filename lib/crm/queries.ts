@@ -66,6 +66,9 @@ export async function fetchCrmStats(admin: Admin) {
   };
 }
 
+/**
+ * Collects payment data from the last 30 days for the revenue chart.
+ */
 export async function fetchCrmChart(admin: Admin) {
   const since = new Date();
   since.setDate(since.getDate() - 30);
