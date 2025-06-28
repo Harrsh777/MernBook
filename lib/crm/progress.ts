@@ -1,5 +1,8 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 
+/**
+ * Recomputes project progress from completed milestones and stores it as a percentage.
+ */
 export async function recalcProjectProgress(
   admin: SupabaseClient,
   projectId: string
