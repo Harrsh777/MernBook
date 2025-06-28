@@ -1,5 +1,8 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 
+/**
+ * Records a project activity event. Failures are logged and never thrown.
+ */
 export async function logProjectActivity(
   admin: SupabaseClient,
   projectId: string,
