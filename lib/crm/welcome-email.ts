@@ -1,6 +1,9 @@
 /**
  * Optional Resend integration. Set RESEND_API_KEY and RESEND_FROM (e.g. onboarding@yourdomain.com).
  */
+/**
+ * Notifies a client that their dashboard is ready. Needs RESEND_API_KEY and RESEND_FROM.
+ */
 export async function sendClientDashboardReadyEmail(params: {
   to: string;
   clientName: string;
