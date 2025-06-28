@@ -1,3 +1,6 @@
+/**
+ * Emails an invoice PDF through Resend. Returns sent: false when Resend is not configured.
+ */
 export async function sendInvoiceEmail(params: {
   to: string;
   subject: string;
