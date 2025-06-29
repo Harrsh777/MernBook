@@ -1,5 +1,8 @@
 import { createClient } from '@supabase/supabase-js';
 
+/**
+ * True when the public Supabase URL and anon key are set.
+ */
 export function isSupabaseConfigured() {
   return Boolean(
     process.env.NEXT_PUBLIC_SUPABASE_URL &&
