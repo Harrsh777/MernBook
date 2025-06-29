@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { supabaseServer } from "@/lib/supabase-auth";
 
+/**
+ * Guards an API route: resolves the signed-in admin, or an error response for 401/403.
+ */
 export async function requireAdminApi() {
   const supabase = supabaseServer();
   const {
