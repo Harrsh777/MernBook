@@ -1,5 +1,8 @@
 import { jsPDF } from "jspdf";
 
+/**
+ * Builds an invoice as a jsPDF document from the given client and line item details.
+ */
 export function buildInvoicePdf(params: {
   invoiceNumber: string;
   clientName: string;
