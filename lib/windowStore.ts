@@ -38,6 +38,9 @@ const INITIAL_DESKTOP_ITEMS: DesktopItem[] = [
   { id: "resume-icon", windowId: "resume", label: "Resume.pdf", iconType: "file" },
 ];
 
+/**
+ * Tracks open, minimized and stacking state for the desktop windows.
+ */
 export function useWindowStore() {
   const [windows, setWindows] = useState<Record<WindowId, WindowState>>({
     finder: { isOpen: false, isMinimized: false, zIndex: 10 },
