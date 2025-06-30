@@ -1,6 +1,9 @@
 import { createClient as createSupabaseClient } from '@supabase/supabase-js';
 
 // Server-side Supabase client (uses service role key for admin operations)
+/**
+ * Creates a service-role Supabase client without session persistence.
+ */
 export function createServerClient() {
     const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
     const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY!;
