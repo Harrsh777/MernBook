@@ -73,6 +73,9 @@ function quadBezier(p0: number, p1: number, p2: number, t: number): number {
   return oneMinusT * oneMinusT * p0 + 2 * oneMinusT * t * p1 + t * t * p2;
 }
 
+/**
+ * Provides the genie-style minimize and restore animations for windows.
+ */
 export function GenieProvider({ children }: { children: React.ReactNode }) {
   const portalRootRef = useRef<HTMLDivElement | null>(null);
   const savedRects = useRef<Record<string, Rect>>({});
