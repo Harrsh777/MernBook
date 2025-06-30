@@ -32,7 +32,7 @@ Copy `.env.example` to `.env.local` and fill in the values. Supabase, EmailJS an
 | `npm run build` | Create a production build |
 | `npm run start` | Serve the production build |
 | `npm run lint` | Run ESLint |
-| `npm run cron` | Start the daily job-scraping scheduler |
+| `npm run cron` | Start the job-scraping scheduler (runs every 180 minutes) |
 
 ## Project Structure
 
