@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { supabaseServer } from "@/lib/supabase-auth";
 import { CrmSidebar } from "@/components/crm-sidebar";
 import { CrmToaster } from "@/components/crm-toaster";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
+
+export const metadata: Metadata = {
+  title: "CRM",
+  robots: { index: false, follow: false },
+};
 
 export default async function CrmLayout({
   children,
