@@ -10,6 +10,9 @@ export function isSupabaseConfigured() {
   );
 }
 
+/**
+ * True when the Supabase URL and service role key are both set.
+ */
 export function isSupabaseAdminConfigured() {
   return Boolean(
     process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY
