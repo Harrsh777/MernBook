@@ -21,6 +21,9 @@ export function createServerClient() {
 }
 
 // Client-side Supabase client (uses anon key)
+/**
+ * Creates an anon-key Supabase client for use outside the browser.
+ */
 export function createClientClient() {
     const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
     const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
