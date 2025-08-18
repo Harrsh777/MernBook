@@ -364,6 +364,9 @@ export function GenieProvider({ children }: { children: React.ReactNode }) {
   );
 }
 
+/**
+ * Reads the genie animation context. Must be used inside GenieProvider.
+ */
 export function useGenie() {
   const context = useContext(GenieContext);
   if (!context) {
