@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase-server';
 
 // GET - Fetch project data for admin
+/**
+ * Loads a client with its updates and media by project code.
+ */
 export async function GET(
     request: NextRequest,
     { params }: { params: Promise<{ projectCode: string }> }
@@ -75,6 +78,9 @@ export async function GET(
 }
 
 // PUT - Update project data
+/**
+ * Updates client project details by project code.
+ */
 export async function PUT(
     request: NextRequest,
     { params }: { params: Promise<{ projectCode: string }> }
