@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase-server';
 
 // POST - Upload media
+/**
+ * Adds a media item to a client project.
+ */
 export async function POST(request: NextRequest) {
     try {
         const formData = await request.formData();
@@ -68,6 +71,9 @@ export async function POST(request: NextRequest) {
 }
 
 // DELETE - Delete media
+/**
+ * Removes a media item from a client project.
+ */
 export async function DELETE(request: NextRequest) {
     try {
         const { searchParams } = new URL(request.url);
