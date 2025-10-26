@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase-server';
 
 // POST - Create update
+/**
+ * Creates a client update.
+ */
 export async function POST(request: NextRequest) {
     try {
         const body = await request.json();
@@ -33,6 +36,9 @@ export async function POST(request: NextRequest) {
 }
 
 // PUT - Update update
+/**
+ * Edits an existing client update.
+ */
 export async function PUT(request: NextRequest) {
     try {
         const body = await request.json();
@@ -64,6 +70,9 @@ export async function PUT(request: NextRequest) {
 }
 
 // DELETE - Delete update
+/**
+ * Deletes a client update.
+ */
 export async function DELETE(request: NextRequest) {
     try {
         const { searchParams } = new URL(request.url);
