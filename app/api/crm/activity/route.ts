@@ -3,6 +3,9 @@ import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 import { fetchCrmActivity } from "@/lib/crm/queries";
 
+/**
+ * Lists recent project activity for the CRM feed.
+ */
 export async function GET(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
