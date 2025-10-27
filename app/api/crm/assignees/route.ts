@@ -3,6 +3,9 @@ import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 
 /** Profiles that can be assigned CRM tasks (admins + clients). */
+/**
+ * Lists profiles that can be assigned to CRM work.
+ */
 export async function GET() {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
