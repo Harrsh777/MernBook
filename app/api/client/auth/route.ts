@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createServerClient } from '@/lib/supabase-server';
 import bcrypt from 'bcryptjs';
 
+/**
+ * Authenticates a client with their project code and password.
+ */
 export async function POST(request: NextRequest) {
     try {
         const { projectCode, password } = await request.json();
