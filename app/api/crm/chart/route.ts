@@ -4,6 +4,9 @@ import { requireAdminApi } from "@/lib/crm/require-admin";
 import { fetchCrmChart } from "@/lib/crm/queries";
 
 /** Last 30 days of paid revenue (by paid_at day). */
+/**
+ * Returns revenue chart data for the CRM dashboard.
+ */
 export async function GET() {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
