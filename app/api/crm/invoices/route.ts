@@ -7,6 +7,9 @@ import { requireAdminApi } from "@/lib/crm/require-admin";
 import { buildInvoicePdf } from "@/lib/crm/invoice-pdf";
 import { sendInvoiceEmail } from "@/lib/crm/invoice-email";
 
+/**
+ * Lists invoices.
+ */
 export async function GET() {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
@@ -34,6 +37,9 @@ export async function GET() {
   return NextResponse.json({ invoices: data ?? [] });
 }
 
+/**
+ * Creates an invoice.
+ */
 export async function POST(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
