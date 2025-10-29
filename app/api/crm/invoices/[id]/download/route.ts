@@ -2,6 +2,9 @@ import { NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 
+/**
+ * Streams an invoice as a PDF download.
+ */
 export async function GET(
   _req: Request,
   { params }: { params: Promise<{ id: string }> }
