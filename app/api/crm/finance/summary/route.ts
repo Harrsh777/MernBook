@@ -9,6 +9,9 @@ function monthBounds(ym: string) {
   return { start: start.toISOString(), end: end.toISOString(), y, m };
 }
 
+/**
+ * Summarizes payments, milestones and expenses for the finance page.
+ */
 export async function GET(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
