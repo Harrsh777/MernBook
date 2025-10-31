@@ -5,6 +5,9 @@ const unauthorized = () =>
 import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 
+/**
+ * Lists timeline events for a job application.
+ */
 export async function GET(
   _req: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -49,6 +52,9 @@ export async function GET(
   return NextResponse.json({ events: data ?? [] });
 }
 
+/**
+ * Adds a timeline event to a job application.
+ */
 export async function POST(
   req: Request,
   { params }: { params: Promise<{ id: string }> }
