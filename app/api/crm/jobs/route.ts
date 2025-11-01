@@ -5,6 +5,9 @@ const unauthorized = () =>
 import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 
+/**
+ * Lists tracked job applications.
+ */
 export async function GET() {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
@@ -33,6 +36,9 @@ export async function GET() {
   return NextResponse.json({ jobs: data ?? [] });
 }
 
+/**
+ * Creates a job application and its first timeline event.
+ */
 export async function POST(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
