@@ -4,6 +4,9 @@ import { requireAdminApi } from "@/lib/crm/require-admin";
 import { logProjectActivity } from "@/lib/crm/activity";
 import { recalcProjectProgress } from "@/lib/crm/progress";
 
+/**
+ * Updates a project milestone, for example marking it completed.
+ */
 export async function PATCH(
   req: Request,
   { params }: { params: Promise<{ id: string; milestoneId: string }> }
