@@ -2,6 +2,9 @@ import { NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 
+/**
+ * Lists payment milestones.
+ */
 export async function GET(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
@@ -44,6 +47,9 @@ export async function GET(req: Request) {
   return NextResponse.json({ milestones: enriched });
 }
 
+/**
+ * Creates a payment milestone.
+ */
 export async function POST(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
