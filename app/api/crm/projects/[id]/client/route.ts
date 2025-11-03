@@ -4,6 +4,9 @@ import { requireAdminApi } from "@/lib/crm/require-admin";
 import { logProjectActivity } from "@/lib/crm/activity";
 import { randomBytes } from "crypto";
 
+/**
+ * Enables or disables the client's access to the project.
+ */
 export async function PATCH(
   req: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -61,6 +64,9 @@ export async function PATCH(
   return NextResponse.json({ ok: true });
 }
 
+/**
+ * Resets the client password and returns a new temporary one.
+ */
 export async function POST(
   req: Request,
   { params }: { params: Promise<{ id: string }> }
