@@ -4,6 +4,9 @@ import { requireAdminApi } from "@/lib/crm/require-admin";
 import { logProjectActivity } from "@/lib/crm/activity";
 import { recalcProjectProgress } from "@/lib/crm/progress";
 
+/**
+ * Adds a milestone to a project.
+ */
 export async function POST(
   req: Request,
   { params }: { params: Promise<{ id: string }> }
