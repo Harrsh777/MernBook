@@ -3,6 +3,9 @@ import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 import { logProjectActivity } from "@/lib/crm/activity";
 
+/**
+ * Loads a project with its milestones, payments and activity.
+ */
 export async function GET(
   _req: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -61,6 +64,9 @@ export async function GET(
   });
 }
 
+/**
+ * Updates project fields.
+ */
 export async function PATCH(
   req: Request,
   { params }: { params: Promise<{ id: string }> }
