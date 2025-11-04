@@ -12,6 +12,9 @@ function generateTempPassword() {
   return randomBytes(12).toString("base64url").slice(0, 14);
 }
 
+/**
+ * Lists CRM projects with client details.
+ */
 export async function GET() {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
@@ -35,6 +38,9 @@ export async function GET() {
   }
 }
 
+/**
+ * Creates a CRM project.
+ */
 export async function POST(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
