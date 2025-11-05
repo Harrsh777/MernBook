@@ -5,6 +5,9 @@ const unauthorized = () =>
 import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { requireAdminApi } from "@/lib/crm/require-admin";
 
+/**
+ * Lists tasks.
+ */
 export async function GET(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
@@ -42,6 +45,9 @@ export async function GET(req: Request) {
   return NextResponse.json({ tasks: data ?? [] });
 }
 
+/**
+ * Creates a task.
+ */
 export async function POST(req: Request) {
   const gate = await requireAdminApi();
   if (gate.error) return gate.error;
