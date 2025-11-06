@@ -15,6 +15,9 @@ interface JobListing {
 }
 
 // Simple fallback scraping using fetch and basic parsing
+/**
+ * Scrapes job listings without Puppeteer, filtered by keyword.
+ */
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
