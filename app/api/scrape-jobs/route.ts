@@ -1173,6 +1173,9 @@ async function scrapeCompanyJobs(config: ScrapingConfig): Promise<JobListing[]> 
   }
 }
 
+/**
+ * Scrapes job listings, optionally filtered by company and keyword.
+ */
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
@@ -1229,6 +1232,9 @@ export async function GET(request: NextRequest) {
   }
 }
 
+/**
+ * Scrapes a limited set of companies and stores the results.
+ */
 export async function POST() {
   try {
     
