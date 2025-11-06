@@ -35,6 +35,9 @@ const getSupabaseClient = async () => {
   }
 };
 
+/**
+ * Searches stored jobs with keyword, company, location and type filters, paginated.
+ */
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
@@ -153,6 +156,9 @@ export async function GET(request: NextRequest) {
   }
 }
 
+/**
+ * Saves scraped jobs, upserting them into the jobs table.
+ */
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
@@ -270,6 +276,9 @@ export async function POST(request: NextRequest) {
   }
 }
 
+/**
+ * Clears all stored jobs.
+ */
 export async function DELETE() {
   try {
     const supabaseAdmin = await getSupabaseClient();
