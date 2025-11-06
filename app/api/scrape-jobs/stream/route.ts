@@ -413,6 +413,9 @@ async function scrapeCompanyJobsStream(
   }
 }
 
+/**
+ * Streams scraping progress and results to the client as server-sent events.
+ */
 export async function GET() {
   const encoder = new TextEncoder();
 
