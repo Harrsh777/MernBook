@@ -28,6 +28,9 @@ const getSupabaseClient = async () => {
   }
 };
 
+/**
+ * Lists liked jobs, paginated.
+ */
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
@@ -103,6 +106,9 @@ export async function GET(request: NextRequest) {
   }
 }
 
+/**
+ * Marks a job as liked.
+ */
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
@@ -180,6 +186,9 @@ export async function POST(request: NextRequest) {
   }
 }
 
+/**
+ * Removes a job from the liked list using the jobId query parameter.
+ */
 export async function DELETE(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
