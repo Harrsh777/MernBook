@@ -2,6 +2,9 @@ import { NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase-client";
 import { supabaseServer } from "@/lib/supabase-auth";
 
+/**
+ * Creates a client profile on behalf of an admin.
+ */
 export async function POST(req: Request) {
   let supabaseAdmin: ReturnType<typeof getSupabaseAdmin>;
   try {
