@@ -294,6 +294,9 @@ async function scrapeCompanyJobs(config: ScrapingConfig): Promise<JobListing[]> 
   }
 }
 
+/**
+ * Scrapes configured companies and stores the jobs. Called on a schedule by the cron script.
+ */
 export async function GET() {
   try {
     
