@@ -20,6 +20,9 @@ function formatTime(iso: string) {
   }
 }
 
+/**
+ * Renders the recent project activity list on the CRM dashboard.
+ */
 export function CrmActivityFeed({ items }: { items: ActivityItem[] }) {
   return (
     <Card>
