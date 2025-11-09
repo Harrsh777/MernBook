@@ -86,6 +86,9 @@ const columns: ColumnDef<CrmProjectRow>[] = [
   },
 ];
 
+/**
+ * Table of CRM projects with status, progress and payment details.
+ */
 export function CrmProjectsTable({ projects }: { projects: CrmProjectRow[] }) {
   const table = useReactTable({
     data: projects,
