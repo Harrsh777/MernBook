@@ -23,6 +23,9 @@ const chartConfig = {
   },
 } satisfies ChartConfig;
 
+/**
+ * Area chart of recent revenue for the CRM dashboard.
+ */
 export function CrmRevenueChart({
   points,
 }: {
