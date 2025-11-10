@@ -26,6 +26,9 @@ import {
   SidebarRail,
 } from "@/components/ui/sidebar";
 
+/**
+ * Navigation sidebar for the CRM section.
+ */
 export function CrmSidebar({
   user,
 }: {
