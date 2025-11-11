@@ -114,6 +114,9 @@ function Column({
   );
 }
 
+/**
+ * Drag-and-drop kanban board for CRM tasks.
+ */
 export function CrmTaskKanban({
   tasks,
   onStatusChange,
