@@ -2,6 +2,9 @@
 
 import React, { useState } from "react";
 
+/**
+ * Calculator app for the desktop.
+ */
 export default function CalculatorWindow() {
   const [display, setDisplay] = useState("0");
   const [prevVal, setPrevVal] = useState<number | null>(null);
