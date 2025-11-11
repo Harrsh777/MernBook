@@ -3,6 +3,9 @@
 import React from "react";
 import DepthCarousel from "../DepthCarousel";
 
+/**
+ * Desktop window listing certifications.
+ */
 export default function CertificationsWindow() {
   const items = [
     {
