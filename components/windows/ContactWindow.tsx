@@ -4,6 +4,9 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { Github, Globe, Linkedin, Twitter, Mail, Copy, Check, Send, Sparkles } from "lucide-react";
 
+/**
+ * Desktop window with the contact form.
+ */
 export default function ContactWindow() {
   const [copied, setCopied] = useState(false);
   const email = "Harrshh077@gmail.com";
