@@ -8,6 +8,9 @@ interface FinderWindowProps {
   onOpenWindow?: (id: WindowId) => void;
 }
 
+/**
+ * Finder-style file browser that opens other desktop windows.
+ */
 export default function FinderWindow({ onOpenWindow }: FinderWindowProps) {
   const [activeFolder, setActiveFolder] = useState<string>("Work");
 
