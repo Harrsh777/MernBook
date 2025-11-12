@@ -3,6 +3,9 @@
 import React, { useState } from "react";
 import { Briefcase, Calendar, ShieldCheck, Code, Cpu, Award, ChevronRight } from "lucide-react";
 
+/**
+ * Desktop window showing work experience.
+ */
 export default function ExperienceWindow() {
   const [selectedIdx, setSelectedIdx] = useState(0);
 
