@@ -33,6 +33,9 @@ interface Track {
   audioUrl: string;
 }
 
+/**
+ * Music player app for the desktop.
+ */
 export default function MusicWindow() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentIdx, setCurrentIdx] = useState(0);
