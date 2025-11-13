@@ -4,6 +4,9 @@ import React from "react";
 import Image from "next/image";
 import { ExternalLink, Github } from "lucide-react";
 
+/**
+ * Desktop window showcasing projects.
+ */
 export default function ProjectsWindow() {
   const projects = [
     {
