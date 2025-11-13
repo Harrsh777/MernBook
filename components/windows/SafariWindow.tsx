@@ -15,6 +15,9 @@ import {
   Filter,
 } from "lucide-react";
 
+/**
+ * Browser-style window with an address bar.
+ */
 export default function SafariWindow() {
   const [addressBar, setAddressBar] = useState("harshsrivastava.in/blogs");
   const [searchQuery, setSearchQuery] = useState("");
