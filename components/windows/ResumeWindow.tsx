@@ -3,6 +3,9 @@
 import React from "react";
 import { Download, Award, GraduationCap, Code2, CheckCircle2 } from "lucide-react";
 
+/**
+ * Desktop window for viewing the resume.
+ */
 export default function ResumeWindow() {
   return (
     <div className="h-full w-full bg-transparent p-6 md:p-8 text-white select-text overflow-y-auto backdrop-blur-2xl">
