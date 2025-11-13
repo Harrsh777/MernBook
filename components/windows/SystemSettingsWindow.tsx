@@ -14,6 +14,9 @@ import {
   Sparkles,
 } from "lucide-react";
 
+/**
+ * System settings app for the desktop.
+ */
 export default function SystemSettingsWindow() {
   const [activeTab, setActiveTab] = useState<"about" | "appearance" | "network" | "sound">("about");
   const [accentColor, setAccentColor] = useState("blue");
