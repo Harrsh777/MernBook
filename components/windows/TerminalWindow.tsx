@@ -8,6 +8,9 @@ interface CommandLog {
   output: React.ReactNode;
 }
 
+/**
+ * Interactive terminal emulator window.
+ */
 export default function TerminalWindow() {
   const { openWindow } = useWindowStore();
   const [inputVal, setInputVal] = useState("");
