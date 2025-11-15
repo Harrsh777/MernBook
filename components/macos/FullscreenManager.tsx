@@ -34,6 +34,9 @@ export function useFullscreen() {
   return { isFullscreen, toggleFullscreen, showToast, setShowToast };
 }
 
+/**
+ * Toast shown when the desktop enters fullscreen.
+ */
 export default function FullscreenToast({ show }: { show: boolean; onClose?: () => void }) {
   if (!show) return null;
 
