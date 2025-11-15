@@ -10,6 +10,9 @@ interface TrashWindowProps {
   onEmptyTrash: () => void;
 }
 
+/**
+ * Desktop window showing trashed items.
+ */
 export default function TrashWindow({
   trashedItems,
   onRestoreItem,
