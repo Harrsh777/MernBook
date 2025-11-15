@@ -38,6 +38,9 @@ interface ControlCenterProps {
   onOpenWindow?: (id: WindowId) => void;
 }
 
+/**
+ * Control center panel with brightness, volume and quick toggles.
+ */
 export default function ControlCenter({
   isOpen,
   onClose,
