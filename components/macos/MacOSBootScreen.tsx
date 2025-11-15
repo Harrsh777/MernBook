@@ -9,6 +9,9 @@ interface MacOSBootScreenProps {
   forceReboot?: boolean;
 }
 
+/**
+ * Boot animation shown before the desktop loads. Calls onComplete when finished.
+ */
 export default function MacOSBootScreen({ onComplete, forceReboot = false }: MacOSBootScreenProps) {
   const [phase, setPhase] = useState<"initial" | "logo" | "bar" | "filling" | "glow" | "fadeout" | "done">("initial");
   const [progress, setProgress] = useState(0);
