@@ -21,6 +21,9 @@ interface NotificationCenterProps {
   onOpenWindow: (id: WindowId) => void;
 }
 
+/**
+ * Slide-in panel listing desktop notifications.
+ */
 export default function NotificationCenter({
   isOpen,
   onClose,
