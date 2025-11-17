@@ -3,6 +3,9 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 
+/**
+ * Idle screen saver for the desktop.
+ */
 export default function ScreenSaver() {
   const [isActive, setIsActive] = useState(false);
   const [timeStr, setTimeStr] = useState("9:41");
