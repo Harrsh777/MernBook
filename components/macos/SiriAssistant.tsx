@@ -44,6 +44,9 @@ const KNOWLEDGE_BASE = [
   },
 ];
 
+/**
+ * Siri-style assistant overlay.
+ */
 export default function SiriAssistant({ isOpen, onClose }: SiriAssistantProps) {
   const [response, setResponse] = useState<string>(
     "Hi, I'm Siri — Harsh's AI Portfolio Assistant. Ask me anything about his projects, AWS certifications, experience, or skills!"
