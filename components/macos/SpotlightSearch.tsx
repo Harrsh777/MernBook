@@ -19,6 +19,9 @@ interface SearchResult {
   keywords?: string[];
 }
 
+/**
+ * Spotlight-style search overlay that opens windows.
+ */
 export default function SpotlightSearch({ isOpen, onClose, onOpenWindow }: SpotlightSearchProps) {
   const [query, setQuery] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
