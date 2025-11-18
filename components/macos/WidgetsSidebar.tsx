@@ -8,6 +8,9 @@ interface WidgetsSidebarProps {
   onClose: () => void;
 }
 
+/**
+ * Sidebar of desktop widgets.
+ */
 export default function WidgetsSidebar({ isOpen, onClose }: WidgetsSidebarProps) {
   if (!isOpen) return null;
 
