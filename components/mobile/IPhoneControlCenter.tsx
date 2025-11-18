@@ -27,6 +27,9 @@ interface IPhoneControlCenterProps {
   setVolume: (val: number) => void;
 }
 
+/**
+ * iPhone-style control center with brightness and volume sliders.
+ */
 export default function IPhoneControlCenter({
   isOpen,
   onClose,
