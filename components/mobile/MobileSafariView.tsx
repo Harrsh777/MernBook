@@ -24,6 +24,9 @@ import ExperienceWindow from "../windows/ExperienceWindow";
 import CertificationsWindow from "../windows/CertificationsWindow";
 import SafariWindow from "../windows/SafariWindow";
 
+/**
+ * Mobile Safari-style in-app browser.
+ */
 export default function MobileSafariView() {
   const [activeTab, setActiveTab] = useState<"home" | "projects" | "experience" | "certs" | "blogs">("home");
   const [copied, setCopied] = useState(false);
