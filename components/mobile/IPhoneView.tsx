@@ -22,6 +22,9 @@ import {
   SafariApp,
 } from "./apps/IPhoneApps";
 
+/**
+ * Mobile layout that presents the site as an iPhone interface.
+ */
 export default function IPhoneView() {
   const [isLocked, setIsLocked] = useState(true);
   const [openApp, setOpenApp] = useState<AppId | null>(null);
