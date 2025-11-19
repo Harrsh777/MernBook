@@ -49,6 +49,9 @@ interface IPhoneHomeScreenProps {
   wallpaperSrc?: string;
 }
 
+/**
+ * iPhone-style home screen with app icons.
+ */
 export default function IPhoneHomeScreen({
   onOpenApp,
   onOpenControlCenter,
