@@ -20,6 +20,9 @@ interface IPhoneLockScreenProps {
   wallpaperSrc?: string;
 }
 
+/**
+ * iPhone-style lock screen, unlocked by swiping up or tapping.
+ */
 export default function IPhoneLockScreen({
   onUnlock,
   onOpenCamera,
