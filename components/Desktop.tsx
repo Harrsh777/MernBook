@@ -36,6 +36,9 @@ import FullscreenToast, { useFullscreen } from "./macos/FullscreenManager";
 import PWAInstaller from "./macos/PWAInstaller";
 import MacOSBootScreen from "./macos/MacOSBootScreen";
 
+/**
+ * Desktop layout that hosts the menu bar, icons, windows and dock.
+ */
 export default function Desktop() {
   const {
     windows,
