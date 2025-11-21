@@ -16,6 +16,9 @@ interface MenuBarProps {
   isFullscreen?: boolean;
 }
 
+/**
+ * Top menu bar with menus and status items.
+ */
 export default function MenuBar({
   onOpenWindow,
   onToggleSpotlight,
