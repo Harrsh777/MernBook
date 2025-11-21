@@ -20,6 +20,9 @@ interface DockItemData {
   icon: React.ReactNode;
 }
 
+/**
+ * Application dock with minimize and bounce animations.
+ */
 export default function Dock({ windows, onToggleWindow, bouncingDockId }: DockProps) {
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
   const { minimizeWindow, saveWindowRect } = useGenie();
