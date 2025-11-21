@@ -16,6 +16,9 @@ interface DesktopIconProps {
   onMoveToTrash: (itemId: string) => void;
 }
 
+/**
+ * Desktop icon that opens its associated window.
+ */
 export default function DesktopIcon({
   itemId,
   windowId,
