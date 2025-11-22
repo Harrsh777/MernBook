@@ -18,6 +18,9 @@ interface WindowProps {
   height?: string;
 }
 
+/**
+ * Draggable window frame with title bar controls.
+ */
 export default function Window({
   id,
   title,
