@@ -160,6 +160,9 @@ const CaseStudyEntry = ({
 /*                               MAIN SECTION                                  */
 /* -------------------------------------------------------------------------- */
 
+/**
+ * Grid of portfolio projects with links to each live project.
+ */
 const PortfolioGrid = () => {
   const [projects, setProjects] = useState(PROJECTS);
 
