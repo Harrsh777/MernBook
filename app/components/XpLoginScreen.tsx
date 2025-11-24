@@ -9,6 +9,9 @@ type XpLoginScreenProps = {
   onShutdown: () => void;
 };
 
+/**
+ * Windows XP-style login screen with restart and shutdown actions.
+ */
 const XpLoginScreen: React.FC<XpLoginScreenProps> = ({
   onLogin,
   onRestart,
