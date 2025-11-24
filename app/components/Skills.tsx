@@ -128,6 +128,9 @@ const SkillCategoryBlock = ({ category }: { category: SkillCategory }) => {
 /*                                MAIN                                          */
 /* -------------------------------------------------------------------------- */
 
+/**
+ * Skills section of the portfolio.
+ */
 const Skills = () => {
   return (
     <section
