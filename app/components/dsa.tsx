@@ -90,6 +90,9 @@ const HeatmapDay = ({ count, date }: HeatmapDayProps) => {
 
 // --- MAIN DASHBOARD COMPONENT ---
 
+/**
+ * Dashboard of LeetCode and DSA progress.
+ */
 const LeetCodeDashboard = () => {
   const [hoveredBadge, setHoveredBadge] = useState<number | null>(null);
 
