@@ -177,6 +177,9 @@ const certifications = [
   }
 ];
 
+/**
+ * Carousel of certifications.
+ */
 const CertificationsCarousel = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [direction, setDirection] = useState<'left' | 'right'>('right');
