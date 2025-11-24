@@ -15,6 +15,9 @@ type ExperienceItem = {
   duration: string;
 };
 
+/**
+ * Timeline of work experience.
+ */
 const ExperienceTimeline = () => {
 
   const experiences: ExperienceItem[] = [
