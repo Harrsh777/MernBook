@@ -5,6 +5,9 @@ import { useRouter } from 'next/navigation';
 
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'] });
 
+/**
+ * Page footer with navigation and social links.
+ */
 const TestimonialFooter = () => {
   const router = useRouter();
 
