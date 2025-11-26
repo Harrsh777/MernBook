@@ -32,6 +32,9 @@ export interface StaggeredMenuProps {
   router?: { push: (path: string) => void };
 }
 
+/**
+ * Full-screen menu with staggered open and close animations.
+ */
 export const StaggeredMenu: React.FC<StaggeredMenuProps> = ({
   position = 'right',
   colors = ['#B19EEF', '#5227FF'],
