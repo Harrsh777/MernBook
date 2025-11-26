@@ -76,6 +76,9 @@ const DEFAULT_ITEMS: DepthCarouselItem[] = [
 const clamp = (v: number, min: number, max: number) => Math.min(Math.max(v, min), max);
 const normalizeItem = (it: DepthCarouselItem) => (typeof it === 'string' ? { image: it, alt: '', title: '' } : it);
 
+/**
+ * Carousel that presents items with a depth effect.
+ */
 const DepthCarousel = ({
   items = DEFAULT_ITEMS,
   cardWidth = 300,
