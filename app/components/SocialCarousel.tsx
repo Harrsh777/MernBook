@@ -144,6 +144,9 @@ const SocialCard = ({ platform, isFirst }: { platform: typeof platforms[0]; isFi
   )
 }
 
+/**
+ * Carousel of social profile links.
+ */
 export default function SocialCarousel() {
   const containerRef = useRef<HTMLDivElement>(null)
 
