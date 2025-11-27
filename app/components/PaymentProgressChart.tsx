@@ -7,6 +7,9 @@ interface PaymentProgressChartProps {
     amountPaid: number;
 }
 
+/**
+ * Pie chart of paid versus remaining project payments.
+ */
 export default function PaymentProgressChart({
     totalAmount,
     amountPaid,
