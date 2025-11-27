@@ -16,6 +16,9 @@ interface MediaGalleryProps {
     onDelete?: (id: string, imageUrl: string) => void;
 }
 
+/**
+ * Grid of project media with an optional delete action.
+ */
 export default function MediaGallery({ media, onDelete }: MediaGalleryProps) {
     const [selectedImage, setSelectedImage] = useState<MediaItem | null>(null);
 
