@@ -257,6 +257,9 @@ const syncUniforms = (program: Program, props: RuntimeProps): void => {
   uniforms.uRipple.value = props.ripple ? 1 : 0;
 };
 
+/**
+ * Animated text rendered with a warp effect.
+ */
 const WarpText = ({
   text = 'Bend the moment',
   color = '#f8f5ff',
