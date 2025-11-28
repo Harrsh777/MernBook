@@ -8,7 +8,7 @@ interface PaymentProgressChartProps {
 }
 
 /**
- * Pie chart of paid versus remaining project payments.
+ * Circular progress chart showing how much of the project payment has been made.
  */
 export default function PaymentProgressChart({
     totalAmount,
