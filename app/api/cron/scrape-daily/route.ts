@@ -325,7 +325,6 @@ export async function GET() {
         
         if (storeResponse.ok) {
           const storeResult = await storeResponse.json();
-          console.log('Jobs stored successfully:', storeResult);
           
           return NextResponse.json({
             success: true,
