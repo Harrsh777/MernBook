@@ -1245,7 +1245,6 @@ export async function POST() {
     
     for (const config of limitedConfigs) {
       try {
-        console.log(`Scraping ${config.name}...`);
         const companyJobs = await scrapeCompanyJobs(config);
         jobs.push(...companyJobs);
       } catch (error) {
@@ -1254,7 +1253,6 @@ export async function POST() {
       }
     }
 
-    console.log(`Total jobs scraped: ${jobs.length}`);
 
     // Store jobs in the jobs API
     if (jobs.length > 0) {
@@ -1267,7 +1265,6 @@ export async function POST() {
         
         if (storeResponse.ok) {
           const storeResult = await storeResponse.json();
-          console.log('Jobs stored successfully:', storeResult);
         } else {
           console.error('Failed to store jobs:', await storeResponse.text());
         }
