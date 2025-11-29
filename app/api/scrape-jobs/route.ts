@@ -1058,7 +1058,6 @@ async function scrapeCompanyJobs(config: ScrapingConfig): Promise<JobListing[]> 
           console.log(`No job elements found for ${config.name}`);
           // Try to get any links that might be job postings
           const links = $('a[href*="job"], a[href*="career"], a[href*="position"], a[href*="search"]');
-          console.log(`Found ${links.length} potential job links`);
           
           // Create job elements from links if no containers found
           if (links.length > 0) {
