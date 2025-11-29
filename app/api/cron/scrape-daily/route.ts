@@ -312,7 +312,6 @@ export async function GET() {
       }
     }
 
-    console.log(`Total jobs scraped: ${allJobs.length}`);
 
     // Store jobs in the jobs API
     if (allJobs.length > 0) {
