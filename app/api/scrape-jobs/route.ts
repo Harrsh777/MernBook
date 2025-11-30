@@ -1262,9 +1262,7 @@ export async function POST() {
           body: JSON.stringify({ jobs })
         });
         
-        if (storeResponse.ok) {
-          const storeResult = await storeResponse.json();
-        } else {
+        if (!storeResponse.ok) {
           console.error('Failed to store jobs:', await storeResponse.text());
         }
       } catch (storeError) {
