@@ -41,6 +41,14 @@ Copy `.env.example` to `.env.local` and fill in the values. Supabase, EmailJS an
 - `components/` - shared UI, including the macOS and iPhone style desktop
 - `lib/` - Supabase clients, CRM helpers and shared utilities
 
+## API Overview
+
+- `/api/crm/*` - admin-only CRM endpoints (projects, tasks, meetings, invoices, finance); guarded by `requireAdminApi`
+- `/api/admin/*` - admin dashboard endpoints for clients, updates and media
+- `/api/client/*` - client portal login and project data
+- `/api/jobs`, `/api/liked-jobs`, `/api/scrape-jobs/*` - job search, likes and scraping
+- `/api/cron/scrape-daily` - scheduled scraping entry point used by `npm run cron`
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
