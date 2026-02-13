@@ -16,8 +16,6 @@ export async function GET(
             );
         }
 
-        console.log('Fetching project:', projectCode);
-
         const supabase = createServerClient();
 
         const { data: client, error: clientError } = await supabase
