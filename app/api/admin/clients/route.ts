@@ -19,7 +19,6 @@ export async function GET() {
             );
         }
 
-        console.log(`Fetched ${clients?.length || 0} clients`);
         return NextResponse.json({ clients: clients || [] });
     } catch (error) {
         console.error('Error fetching clients:', error);
