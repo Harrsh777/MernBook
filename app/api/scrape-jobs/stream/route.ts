@@ -170,7 +170,7 @@ async function scrapeCompanyJobsStream(
     });
   } catch (error) {
     console.error(`Failed to launch Puppeteer for ${config.name}:`, error);
-    console.log('Falling back to mock data...');
+    console.warn('Falling back to mock data...');
     
     // Send fallback notifications
     sendData({
