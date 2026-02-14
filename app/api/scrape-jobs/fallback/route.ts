@@ -21,8 +21,6 @@ export async function GET(request: NextRequest) {
     const company = searchParams.get('company');
     const keyword = searchParams.get('keyword');
 
-    console.log('Using fallback scraping method...');
-    
     const jobs: JobListing[] = [];
     
     // Simple mock jobs for demonstration when Puppeteer fails
@@ -77,8 +75,6 @@ export async function GET(request: NextRequest) {
       : mockJobs;
 
     jobs.push(...filteredJobs);
-
-    console.log(`Fallback scraping completed: ${jobs.length} jobs found`);
 
     return NextResponse.json({
       success: true,
