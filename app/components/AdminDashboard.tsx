@@ -73,7 +73,6 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
             const data = await response.json();
 
             if (response.ok) {
-                console.log('Projects fetched:', data.clients);
                 setProjects(data.clients || []);
             } else {
                 console.error('Error fetching projects:', data.error);
@@ -96,14 +95,12 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
             return;
         }
 
-        console.log('Fetching project data for:', codeToUse);
         setLoading(true);
         try {
             const response = await fetch(`/api/admin/project/${codeToUse}`);
             const data = await response.json();
 
             if (response.ok) {
-                console.log('Project data fetched successfully');
                 setClientData(data.client);
                 setUpdates(data.updates || []);
                 setMedia(data.media || []);
