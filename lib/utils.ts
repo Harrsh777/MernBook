@@ -12,3 +12,13 @@ export function formatCurrency(amount: number, currency = "INR", locale = "en-IN
     maximumFractionDigits: 0,
   }).format(amount)
 }
+
+export function formatDate(
+  value: string | number | Date,
+  locale = "en-IN",
+  options: Intl.DateTimeFormatOptions = { day: "numeric", month: "short", year: "numeric" }
+) {
+  const date = value instanceof Date ? value : new Date(value)
+  if (Number.isNaN(date.getTime())) return ""
+  return new Intl.DateTimeFormat(locale, options).format(date)
+}
