@@ -114,10 +114,11 @@ export default function BudgetPage() {
       {/* Download */}
       <div className="mb-6 w-full max-w-[210mm] flex justify-end">
         <button
+          type="button"
           onClick={handleDownloadPDF}
           className="flex items-center gap-2 bg-slate-900 text-white px-5 py-2.5 rounded-lg hover:bg-black transition font-semibold shadow"
         >
-          <FaDownload />
+          <FaDownload aria-hidden="true" />
           Download PDF
         </button>
       </div>
