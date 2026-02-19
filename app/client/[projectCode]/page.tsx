@@ -129,6 +129,7 @@ export default function ClientDashboardPage() {
                     </h2>
                     <p className="text-slate-600 mb-6">{error || 'Client not found'}</p>
                     <button
+                        type="button"
                         onClick={() => router.push('/client/login')}
                         className="bg-slate-900 text-white px-6 py-2 rounded-lg hover:bg-slate-800 transition-colors"
                     >
@@ -152,6 +153,7 @@ export default function ClientDashboardPage() {
                             <p className="text-sm text-slate-600">{clientData.projectName}</p>
                         </div>
                         <button
+                            type="button"
                             onClick={handleLogout}
                             className="text-slate-600 hover:text-slate-900 text-sm font-medium transition-colors"
                         >
