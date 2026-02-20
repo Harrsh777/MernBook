@@ -43,18 +43,21 @@ const TestimonialFooter = () => {
               </h3>
               <nav className="flex flex-col gap-3 md:gap-4">
                 <button
+                  type="button"
                   onClick={() => handleNavigation('#about')}
                   className={`text-left text-sm md:text-base hover:opacity-70 transition-opacity ${spaceGrotesk.className}`}
                 >
                   About Me
                 </button>
                 <button
+                  type="button"
                   onClick={() => handleNavigation('#case-study')}
                   className={`text-left text-sm md:text-base hover:opacity-70 transition-opacity ${spaceGrotesk.className}`}
                 >
                   Case Studies
                 </button>
                 <button
+                  type="button"
                   onClick={() => handleNavigation('#skills')}
                   className={`text-left text-sm md:text-base hover:opacity-70 transition-opacity ${spaceGrotesk.className}`}
                 >
@@ -70,18 +73,21 @@ const TestimonialFooter = () => {
               </h3>
               <nav className="flex flex-col gap-3 md:gap-4">
                 <button
+                  type="button"
                   onClick={() => router.push('/book')}
                   className={`text-left text-sm md:text-base hover:opacity-70 transition-opacity ${spaceGrotesk.className}`}
                 >
                   My Book
                 </button>
                 <button
+                  type="button"
                   onClick={() => handleNavigation('#certifications')}
                   className={`text-left text-sm md:text-base hover:opacity-70 transition-opacity ${spaceGrotesk.className}`}
                 >
                   Certifications
                 </button>
                 <button
+                  type="button"
                   onClick={() => handleNavigation('#skills')}
                   className={`text-left text-sm md:text-base hover:opacity-70 transition-opacity ${spaceGrotesk.className}`}
                 >
@@ -97,6 +103,7 @@ const TestimonialFooter = () => {
               </h3>
               <nav className="flex flex-col gap-3 md:gap-4">
                 <button
+                  type="button"
                   onClick={() => router.push('/contact')}
                   className={`text-left text-sm md:text-base hover:opacity-70 transition-opacity ${spaceGrotesk.className}`}
                 >
@@ -111,6 +118,7 @@ const TestimonialFooter = () => {
                   Social Media
                 </a>
                 <button
+                  type="button"
                   onClick={() => {
                     const link = document.createElement('a');
                     link.href = '/Harsh_Resume.pdf';
