@@ -177,6 +177,8 @@ Let's find out if you remember how.`
             <div className="border-t border-stone-200 bg-gradient-to-r from-amber-50 to-stone-100">
               <div className="flex justify-between items-center px-4 py-3 sm:px-6 sm:py-4">
                 <button
+                  type="button"
+                  aria-label="Previous page"
                   onClick={prevPage}
                   disabled={currentPage === 0}
                   className="group flex items-center gap-1 sm:gap-2 px-3 py-2 sm:px-5 sm:py-2.5 rounded-full bg-stone-800 text-amber-50 disabled:opacity-20 disabled:cursor-not-allowed hover:bg-stone-700 transition-all duration-300 shadow-lg hover:shadow-xl disabled:hover:bg-stone-800"
@@ -193,6 +195,8 @@ Let's find out if you remember how.`
                 </div>
                 
                 <button
+                  type="button"
+                  aria-label="Next page"
                   onClick={nextPage}
                   disabled={currentPage === pages.length - 1}
                   className="group flex items-center gap-1 sm:gap-2 px-3 py-2 sm:px-5 sm:py-2.5 rounded-full bg-stone-800 text-amber-50 disabled:opacity-20 disabled:cursor-not-allowed hover:bg-stone-700 transition-all duration-300 shadow-lg hover:shadow-xl disabled:hover:bg-stone-800"
