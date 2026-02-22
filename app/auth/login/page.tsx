@@ -78,8 +78,9 @@ function LoginPageContent() {
 
           <form className="mt-8 space-y-4" onSubmit={onSubmit}>
             <div className="space-y-2">
-              <label className="text-xs font-medium text-white/70">Email</label>
+              <label htmlFor="login-email" className="text-xs font-medium text-white/70">Email</label>
               <input
+                id="login-email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 type="email"
@@ -90,8 +91,9 @@ function LoginPageContent() {
               />
             </div>
             <div className="space-y-2">
-              <label className="text-xs font-medium text-white/70">Password</label>
+              <label htmlFor="login-password" className="text-xs font-medium text-white/70">Password</label>
               <input
+                id="login-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 type="password"
