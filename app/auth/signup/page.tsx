@@ -70,8 +70,9 @@ export default function SignupPage() {
 
           <form className="mt-8 space-y-4" onSubmit={onSubmit}>
             <div className="space-y-2">
-              <label className="text-xs font-medium text-white/70">Name</label>
+              <label htmlFor="signup-name" className="text-xs font-medium text-white/70">Name</label>
               <input
+                id="signup-name"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 type="text"
@@ -82,8 +83,9 @@ export default function SignupPage() {
               />
             </div>
             <div className="space-y-2">
-              <label className="text-xs font-medium text-white/70">Email</label>
+              <label htmlFor="signup-email" className="text-xs font-medium text-white/70">Email</label>
               <input
+                id="signup-email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 type="email"
@@ -94,8 +96,9 @@ export default function SignupPage() {
               />
             </div>
             <div className="space-y-2">
-              <label className="text-xs font-medium text-white/70">Password</label>
+              <label htmlFor="signup-password" className="text-xs font-medium text-white/70">Password</label>
               <input
+                id="signup-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 type="password"
