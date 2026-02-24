@@ -57,6 +57,7 @@ export default function AdminPage() {
                             </label>
                             <input
                                 id="adminPassword"
+                                autoComplete="current-password"
                                 type="password"
                                 value={adminPassword}
                                 onChange={(e) => setAdminPassword(e.target.value)}
