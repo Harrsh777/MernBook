@@ -114,6 +114,7 @@ export default function ClientLoginPage() {
                             </label>
                             <input
                                 id="password"
+                                autoComplete="current-password"
                                 type="password"
                                 value={password}
                                 onChange={(e) => setPassword(e.target.value)}
