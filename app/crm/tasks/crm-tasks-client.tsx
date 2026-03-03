@@ -244,7 +244,7 @@ export function CrmTasksClient({
                   </div>
                   {m.meet_url && (
                     <Button variant="outline" size="sm" asChild>
-                      <a href={m.meet_url} target="_blank" rel="noreferrer">
+                      <a href={m.meet_url} target="_blank" rel="noopener noreferrer">
                         Join meet
                       </a>
                     </Button>
