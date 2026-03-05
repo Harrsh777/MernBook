@@ -304,10 +304,8 @@ export async function GET() {
     // Scrape all companies
     for (const config of companyConfigs) {
       try {
-        console.log(`Scraping ${config.name}...`);
         const companyJobs = await scrapeCompanyJobs(config);
         allJobs.push(...companyJobs);
-        console.log(`Added ${companyJobs.length} jobs from ${config.name}`);
       } catch (error) {
         console.error(`Failed to scrape ${config.name}:`, error);
       }
