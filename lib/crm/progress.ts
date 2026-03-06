@@ -9,6 +9,10 @@ export async function recalcProjectProgress(
     .select("completed")
     .eq("project_id", projectId);
 
+  if (error) {
+    console.error("recalcProjectProgress", error.message);
+  }
+
   if (error || !rows?.length) {
     await admin.from("projects").update({ progress: 0 }).eq("id", projectId);
     return 0;
