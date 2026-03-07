@@ -22,3 +22,7 @@ export function formatDate(
   if (Number.isNaN(date.getTime())) return ""
   return new Intl.DateTimeFormat(locale, options).format(date)
 }
+
+export function clamp(value: number, min: number, max: number) {
+  return Math.min(Math.max(value, min), max)
+}
