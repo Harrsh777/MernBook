@@ -8,12 +8,12 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/_next/', '/admin/'],
+        disallow: ['/api/', '/_next/', '/admin/', '/crm/', '/client/', '/auth/'],
       },
       {
         userAgent: ['Googlebot', 'Bingbot', 'Slurp', 'DuckDuckBot'],
         allow: '/',
-        disallow: ['/api/', '/_next/', '/admin/'],
+        disallow: ['/api/', '/_next/', '/admin/', '/crm/', '/client/', '/auth/'],
       },
       // Explicitly allow AI Search Engines & LLM Bots to index content & give accurate answers
       {
