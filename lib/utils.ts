@@ -26,3 +26,8 @@ export function formatDate(
 export function clamp(value: number, min: number, max: number) {
   return Math.min(Math.max(value, min), max)
 }
+
+export function truncate(text: string, maxLength: number, suffix = "…") {
+  if (maxLength < 0 || text.length <= maxLength) return text
+  return text.slice(0, Math.max(0, maxLength - suffix.length)).trimEnd() + suffix
+}
