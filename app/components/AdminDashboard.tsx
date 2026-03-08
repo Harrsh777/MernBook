@@ -416,6 +416,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                         <div className="flex justify-between items-center h-16">
                             <div className="flex items-center gap-4">
                                 <button
+                                    type="button"
                                     onClick={() => {
                                         setViewMode('list');
                                         setClientData(null);
@@ -447,6 +448,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                             <div className="flex items-center gap-3">
                                 <span className="text-xs text-slate-500">Client View</span>
                                 <button
+                                    type="button"
                                     onClick={() => setViewMode('edit')}
                                     className="bg-slate-900 text-white px-4 py-2 rounded-lg text-sm hover:bg-slate-800 transition-colors"
                                 >
@@ -628,6 +630,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                     <div className="flex justify-between items-center h-16">
                         <div className="flex items-center gap-4">
                             <button
+                                type="button"
                                 onClick={() => {
                                     setViewMode('list');
                                     setClientData(null);
@@ -653,6 +656,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                         </div>
                         <div className="flex items-center gap-3">
                             <button
+                                type="button"
                                 onClick={() => setViewMode('client-view')}
                                 className="bg-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm hover:bg-slate-300 transition-colors"
                             >
@@ -679,6 +683,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                     Project Overview
                                 </h2>
                                 <button
+                                    type="button"
                                     onClick={handleUpdateProject}
                                     className="bg-slate-900 text-white px-4 py-2 rounded-lg text-sm hover:bg-slate-800 transition-colors"
                                 >
@@ -786,6 +791,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                     Updates & Notes
                                 </h2>
                                 <button
+                                    type="button"
                                     onClick={() => {
                                         setEditingUpdate(null);
                                         setShowUpdateForm(true);
@@ -819,6 +825,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                             </h3>
                                             <div className="flex gap-2">
                                                 <button
+                                                    type="button"
                                                     onClick={() => {
                                                         setEditingUpdate(update);
                                                         setShowUpdateForm(true);
@@ -828,6 +835,7 @@ export default function AdminDashboard({ initialProjectCode = '' }: AdminDashboa
                                                     Edit
                                                 </button>
                                                 <button
+                                                    type="button"
                                                     onClick={() => handleDeleteUpdate(update.id)}
                                                     className="text-red-600 hover:text-red-800 text-sm"
                                                 >
