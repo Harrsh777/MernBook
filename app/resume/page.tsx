@@ -150,6 +150,7 @@ export default function ResumePage() {
                 >
                   <div className="flex items-center gap-2 bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 rounded-lg p-2">
                     <button
+                        type="button"
                       onClick={handleZoomOut}
                       className="p-2 text-white hover:bg-gray-700/50 rounded-lg transition-all duration-200 hover:scale-105"
                       title="Zoom Out"
@@ -162,6 +163,7 @@ export default function ResumePage() {
                     </span>
                     
                     <button
+                        type="button"
                       onClick={handleZoomIn}
                       className="p-2 text-white hover:bg-gray-700/50 rounded-lg transition-all duration-200 hover:scale-105"
                       title="Zoom In"
@@ -171,6 +173,7 @@ export default function ResumePage() {
                   </div>
                   
                   <button
+                      type="button"
                     onClick={toggleFullscreen}
                     className="p-3 bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 rounded-lg text-white hover:bg-gray-700/50 transition-all duration-200 hover:scale-105"
                     title={isFullscreen ? "Exit Fullscreen" : "Fullscreen"}
@@ -179,6 +182,7 @@ export default function ResumePage() {
                   </button>
                   
                   <button
+                      type="button"
                     onClick={handleDownload}
                     className="flex items-center gap-2 px-4 py-3 bg-gradient-to-r from-yellow-500 to-orange-500 text-black font-semibold rounded-lg hover:from-yellow-400 hover:to-orange-400 transition-all duration-200 hover:scale-105 shadow-lg"
                   >
@@ -210,6 +214,7 @@ export default function ResumePage() {
             >
               {isFullscreen && (
                 <button
+                    type="button"
                   onClick={toggleFullscreen}
                   className="absolute top-4 right-4 z-10 p-3 bg-red-500 text-white rounded-lg hover:bg-red-600 transition-colors shadow-lg"
                 >
