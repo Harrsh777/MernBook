@@ -70,24 +70,28 @@ export default function CalculatorWindow() {
         {/* Row 1: AC, +/-, %, ÷ */}
         <div className="grid grid-cols-4 gap-2.5">
           <button
+              type="button"
             onClick={handleClear}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#a5a5a5] hover:bg-[#d4d4d2] text-black text-xl font-normal flex items-center justify-center transition-colors active:opacity-70"
           >
             {display !== "0" || prevVal !== null ? "C" : "AC"}
           </button>
           <button
+              type="button"
             onClick={handleToggleSign}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#a5a5a5] hover:bg-[#d4d4d2] text-black text-xl font-normal flex items-center justify-center transition-colors active:opacity-70"
           >
             <sup>+</sup>/<sub>-</sub>
           </button>
           <button
+              type="button"
             onClick={handlePercent}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#a5a5a5] hover:bg-[#d4d4d2] text-black text-xl font-normal flex items-center justify-center transition-colors active:opacity-70"
           >
             %
           </button>
           <button
+              type="button"
             onClick={() => handleOp("÷")}
             className={`w-13 h-13 sm:w-14 sm:h-14 rounded-full text-3xl font-medium flex items-center justify-center transition-colors active:opacity-70 ${
               op === "÷" ? "bg-white text-[#ff9f0a]" : "bg-[#ff9f0a] hover:bg-[#ffb340] text-white"
@@ -100,24 +104,28 @@ export default function CalculatorWindow() {
         {/* Row 2: 7, 8, 9, × */}
         <div className="grid grid-cols-4 gap-2.5">
           <button
+              type="button"
             onClick={() => handleNum("7")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             7
           </button>
           <button
+              type="button"
             onClick={() => handleNum("8")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             8
           </button>
           <button
+              type="button"
             onClick={() => handleNum("9")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             9
           </button>
           <button
+              type="button"
             onClick={() => handleOp("×")}
             className={`w-13 h-13 sm:w-14 sm:h-14 rounded-full text-2xl font-medium flex items-center justify-center transition-colors active:opacity-70 ${
               op === "×" ? "bg-white text-[#ff9f0a]" : "bg-[#ff9f0a] hover:bg-[#ffb340] text-white"
@@ -130,24 +138,28 @@ export default function CalculatorWindow() {
         {/* Row 3: 4, 5, 6, - */}
         <div className="grid grid-cols-4 gap-2.5">
           <button
+              type="button"
             onClick={() => handleNum("4")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             4
           </button>
           <button
+              type="button"
             onClick={() => handleNum("5")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             5
           </button>
           <button
+              type="button"
             onClick={() => handleNum("6")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             6
           </button>
           <button
+              type="button"
             onClick={() => handleOp("-")}
             className={`w-13 h-13 sm:w-14 sm:h-14 rounded-full text-3xl font-medium flex items-center justify-center transition-colors active:opacity-70 ${
               op === "-" ? "bg-white text-[#ff9f0a]" : "bg-[#ff9f0a] hover:bg-[#ffb340] text-white"
@@ -160,24 +172,28 @@ export default function CalculatorWindow() {
         {/* Row 4: 1, 2, 3, + */}
         <div className="grid grid-cols-4 gap-2.5">
           <button
+              type="button"
             onClick={() => handleNum("1")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             1
           </button>
           <button
+              type="button"
             onClick={() => handleNum("2")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             2
           </button>
           <button
+              type="button"
             onClick={() => handleNum("3")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             3
           </button>
           <button
+              type="button"
             onClick={() => handleOp("+")}
             className={`w-13 h-13 sm:w-14 sm:h-14 rounded-full text-3xl font-medium flex items-center justify-center transition-colors active:opacity-70 ${
               op === "+" ? "bg-white text-[#ff9f0a]" : "bg-[#ff9f0a] hover:bg-[#ffb340] text-white"
@@ -190,18 +206,21 @@ export default function CalculatorWindow() {
         {/* Row 5: 0 (wide), ., = */}
         <div className="grid grid-cols-4 gap-2.5">
           <button
+              type="button"
             onClick={() => handleNum("0")}
             className="col-span-2 h-13 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-start pl-6 transition-colors active:opacity-70"
           >
             0
           </button>
           <button
+              type="button"
             onClick={() => handleNum(".")}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#333333] hover:bg-[#4a4a4a] text-white text-2xl font-light flex items-center justify-center transition-colors active:opacity-70"
           >
             .
           </button>
           <button
+              type="button"
             onClick={handleEqual}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#ff9f0a] hover:bg-[#ffb340] text-white text-3xl font-medium flex items-center justify-center transition-colors active:opacity-70"
           >
