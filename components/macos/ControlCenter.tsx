@@ -79,6 +79,7 @@ export default function ControlCenter({
           <div className="flex flex-col gap-2.5">
             {/* Wi-Fi Pill */}
             <button
+                type="button"
               onClick={() => setWifiActive(!wifiActive)}
               className={`p-2.5 rounded-[22px] border transition-all flex items-center gap-3 text-left ${
                 wifiActive
@@ -101,6 +102,7 @@ export default function ControlCenter({
             <div className="flex items-center gap-2.5">
               {/* Bluetooth Circle */}
               <button
+                  type="button"
                 onClick={() => setBtActive(!btActive)}
                 className={`w-12 h-12 rounded-full border transition-all flex items-center justify-center shrink-0 shadow-md ${
                   btActive
@@ -113,6 +115,7 @@ export default function ControlCenter({
 
               {/* AirDrop Circle */}
               <button
+                  type="button"
                 onClick={() => setAirDropActive(!airDropActive)}
                 className={`w-12 h-12 rounded-full border transition-all flex items-center justify-center shrink-0 shadow-md ${
                   airDropActive
@@ -149,6 +152,7 @@ export default function ControlCenter({
         <div className="flex items-center gap-2.5">
           {/* Focus Pill */}
           <button
+              type="button"
             onClick={() => setFocusActive(!focusActive)}
             className={`flex-1 p-2.5 rounded-[22px] border transition-all flex items-center gap-2.5 text-left ${
               focusActive
@@ -219,6 +223,7 @@ export default function ControlCenter({
         {/* Bottom Quick Utilities Circle Row */}
         <div className="flex items-center justify-around pt-0.5">
           <button
+              type="button"
             onClick={() => setFocusActive(!focusActive)}
             className="w-12 h-12 rounded-full bg-white/15 border border-white/20 hover:bg-white/25 text-white flex items-center justify-center shadow-sm cursor-pointer transition-transform hover:scale-105 active:scale-95"
             title="Toggle Focus Mode"
@@ -228,6 +233,7 @@ export default function ControlCenter({
 
           {/* Calculator Quick Launcher Button */}
           <button
+              type="button"
             onClick={() => {
               onClose();
               if (onOpenWindow) onOpenWindow("calculator");
@@ -239,6 +245,7 @@ export default function ControlCenter({
           </button>
 
           <button
+              type="button"
             onClick={() => {
               onClose();
               if (onOpenWindow) onOpenWindow("settings");
@@ -250,6 +257,7 @@ export default function ControlCenter({
           </button>
 
           <button
+              type="button"
             onClick={() => {
               onClose();
               if (onOpenWindow) onOpenWindow("finder");
@@ -271,6 +279,7 @@ export default function ControlCenter({
               const isSelected = currentWallpaper === wp.id;
               return (
                 <button
+                    type="button"
                   key={wp.id}
                   onClick={() => onSelectWallpaper(wp.id)}
                   className={`p-2 rounded-xl text-left text-xs font-medium flex items-center justify-between transition-all ${
